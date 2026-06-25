@@ -1,7 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
 .venv/
 venv/
+env/
+ENV/
+
+# Windows venv structure
 Lib/
 Include/
 Scripts/
-__pycache__/
-*.pyc
+
+# Misc
+.pytest_cache/
+.mypy_cache/
