@@ -1,0 +1,247 @@
+{% extends "faculty_base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="page-header">
+  <div class="page-block">
+    <div class="row align-items-center">
+      <div class="col-md-12">
+        <div class="page-header-title">
+          <h5 class="m-b-10">Dashboard</h5>
+        </div>
+        <ul class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="#"><i class="ti ti-home"></i></a>
+          </li>
+          <li class="breadcrumb-item" aria-current="page">Dashboard</li>
+        </ul>
+      </div>
+      <div class="col-md-12 text-end mt-2">
+        <div class="form-check form-switch d-inline-block">
+            <input class="form-check-input" type="checkbox" id="quickActionsToggle" checked>
+            <label class="form-check-label" for="quickActionsToggle">Show Quick Actions</label>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Quick Actions -->
+<div class="row" id="quick-actions-section">
+  <div class="col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Quick Actions</h5>
+      </div>
+      <div class="card-body">
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <a href="{% url 'schedule_list' %}" class="btn btn-warning w-100">
+                    <i class="ti ti-calendar me-2"></i> Class Schedules
+                </a>
+            </div>
+            <div class="col-md-4 mb-3">
+                <a href="{% url 'subject_list' %}" class="btn btn-success w-100">
+                    <i class="ti ti-book me-2"></i> Subject List
+                </a>
+            </div>
+            <div class="col-md-4 mb-3">
+                <a href="{% url 'student_list' %}" class="btn btn-primary w-100">
+                    <i class="ti ti-users me-2"></i> Enroll / Manage Students
+                </a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main dashboard metrics -->
+<div class="row">
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total Subjects</h6>
+        <h3 class="mb-3">{{ total_subjects|default:"0" }}</h3>
+        <p class="mb-0 text-muted">
+          Active this semester
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total Enrolled Students</h6>
+        <h3 class="mb-3">{{ total_students|default:"0" }}</h3> 
+        <p class="mb-0 text-muted">
+          Across all your subjects
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-xl-6">
+    <div class="card bg-primary text-white">
+      <div class="card-body">
+        <h6 class="text-white mb-3">Today's Classes</h6>
+        {% if todays_classes %}
+            <ul class="list-unstyled">
+            {% for cls in todays_classes %}
+                <li class="mb-2">
+                    <strong>{{ cls.schedule.start_time|time:"H:i" }} - {{ cls.schedule.end_time|time:"H:i" }}</strong>: 
+                    {{ cls.schedule.subject.subject_code }} ({{ cls.schedule.section_name }}) - {{ cls.schedule.room }}
+                </li>
+            {% endfor %}
+            </ul>
+        {% else %}
+            <h3 class="mb-3">No classes today</h3>
+            <p class="mb-0 text-white-50">Enjoy your day!</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- My Teaching Load Table -->
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5>My Teaching Load</h5>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Subject Code</th>
+                                <th>Description</th>
+                                <th>Section</th>
+                                <th>Schedule</th>
+                                <th>Room</th>
+                                <th>Enrolled</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for cls in my_classes %}
+                            <tr>
+                                <td>{{ cls.schedule.subject.subject_code }}</td>
+                                <td>{{ cls.schedule.subject.subject_name }}</td>
+                                <td>{{ cls.schedule.section_name }}</td>
+                                <td>{{ cls.schedule.day }} {{ cls.schedule.start_time|time:"H:i" }}-{{ cls.schedule.end_time|time:"H:i" }}</td>
+                                <td>{{ cls.schedule.room }}</td>
+                                <td><span class="badge bg-info">{{ cls.student_count }}</span></td>
+                                <td>
+                                    <a href="#" class="btn btn-sm btn-outline-primary">View Class List</a>
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr>
+                                <td colspan="7" class="text-center">No subjects assigned.</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Charts + Recent Activity -->
+<div class="row">
+
+  <div class="col-xl-8 col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Students per Subject</h5>
+      </div>
+      <div class="card-body">
+        <div id="enrollment-chart" style="height: 300px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-4 col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Recent Enrollments</h5>
+      </div>
+      <div class="card-body">
+
+        {% if recent_enrollments %}
+        <ul class="list-group list-group-flush">
+          {% for item in recent_enrollments %}
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <div>
+              <span class="d-block">{{ item.enrollment.student }}</span>
+              <small class="text-muted">{{ item.schedule.subject.subject_code }}</small>
+            </div>
+            <small class="text-muted">{{ item.enrollment.date_enrolled|date:"M d" }}</small>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="text-muted text-center">No recent enrollments.</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var options = {
+      series: [{
+        name: 'Students',
+        data: {{ chart_data|safe }}
+      }],
+      chart: {
+        type: 'bar',
+        height: 300
+      },
+      plotOptions: {
+        bar: {
+          borderRadius: 4,
+          horizontal: true,
+        }
+      },
+      dataLabels: {
+        enabled: false
+      },
+      xaxis: {
+        categories: {{ chart_labels|safe }},
+      }
+    };
+
+    var chart = new ApexCharts(document.querySelector("#enrollment-chart"), options);
+    chart.render();
+  });
+</script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const toggle = document.getElementById('quickActionsToggle');
+        const section = document.getElementById('quick-actions-section');
+        const storageKey = 'showQuickActions_faculty';
+
+        // Load state
+        const isVisible = localStorage.getItem(storageKey) !== 'false'; // Default true
+        toggle.checked = isVisible;
+        section.style.display = isVisible ? 'flex' : 'none';
+
+        toggle.addEventListener('change', function() {
+            const checked = this.checked;
+            section.style.display = checked ? 'flex' : 'none';
+            localStorage.setItem(storageKey, checked);
+        });
+    });
+</script>
+{% endblock %}

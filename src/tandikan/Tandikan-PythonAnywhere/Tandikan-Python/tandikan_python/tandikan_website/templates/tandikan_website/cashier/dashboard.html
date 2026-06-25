@@ -1,0 +1,169 @@
+{% extends "cashier_base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="page-header">
+  <div class="page-block">
+    <div class="row align-items-center">
+      <div class="col-md-12">
+        <div class="page-header-title">
+          <h5 class="m-b-10">Dashboard</h5>
+        </div>
+        <ul class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="#"><i class="ti ti-home"></i></a>
+          </li>
+          <li class="breadcrumb-item" aria-current="page">Dashboard</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main dashboard metrics -->
+<div class="row">
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total Students</h6>
+        <h3 class="mb-3">{{ total_students|default:"0" }}</h3>
+        <p class="mb-0 text-muted">
+          Active this semester
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total Faculty</h6>
+        <h3 class="mb-3">{{ total_faculty|default:"0" }}</h3>
+        <p class="mb-0 text-muted">
+          Registered instructors
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total Collections</h6>
+        <h3 class="mb-3">₱{{ total_collections|floatformat:2 }}</h3>
+        <p class="mb-0 text-muted">
+          All time
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Collected Today</h6>
+        <h3 class="mb-3">₱{{ today_collections|floatformat:2 }}</h3>
+        <p class="mb-0 text-muted">
+          {{ now|date:"F j, Y" }}
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Charts + Recent Activity -->
+<div class="row">
+
+  <div class="col-xl-8 col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Daily Collections (Last 7 Days)</h5>
+      </div>
+      <div class="card-body">
+        <div id="collections-chart" style="height: 300px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-4 col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Recent Transactions</h5>
+      </div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for payment in recent_payments %}
+                    <tr>
+                        <td>
+                            <h6 class="mb-0">{{ payment.assessment.enrollment.student.last_name }}</h6>
+                            <small class="text-muted">{{ payment.date_paid|date:"M d, H:i" }}</small>
+                        </td>
+                        <td class="text-end">₱{{ payment.amount_paid|floatformat:2 }}</td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="2" class="text-center">No recent transactions.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ApexCharts -->
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var options = {
+            series: [{
+                name: 'Collections',
+                data: {{ chart_data|safe }}
+            }],
+            chart: {
+                type: 'bar',
+                height: 300,
+                toolbar: {
+                    show: false
+                }
+            },
+            plotOptions: {
+                bar: {
+                    borderRadius: 4,
+                    horizontal: false,
+                }
+            },
+            dataLabels: {
+                enabled: false
+            },
+            xaxis: {
+                categories: {{ chart_labels|safe }},
+            },
+            colors: ['#4680ff'],
+            tooltip: {
+                y: {
+                    formatter: function (val) {
+                        return "₱ " + val.toFixed(2)
+                    }
+                }
+            }
+        };
+
+        var chart = new ApexCharts(document.querySelector("#collections-chart"), options);
+        chart.render();
+    });
+</script>
+{% endblock %}

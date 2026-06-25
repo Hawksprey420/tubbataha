@@ -1,0 +1,166 @@
+{% extends "college_base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="page-header">
+  <div class="page-block">
+    <div class="row align-items-center">
+      <div class="col-md-12">
+        <div class="page-header-title">
+          <h5 class="m-b-10">Dashboard</h5>
+        </div>
+        <ul class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="#"><i class="ti ti-home"></i></a>
+          </li>
+          <li class="breadcrumb-item" aria-current="page">Dashboard</li>
+        </ul>
+      </div>
+      <div class="col-md-12 text-end mt-2">
+        <div class="form-check form-switch d-inline-block">
+            <input class="form-check-input" type="checkbox" id="quickActionsToggle" checked>
+            <label class="form-check-label" for="quickActionsToggle">Show Quick Actions</label>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Quick Actions -->
+<div class="row" id="quick-actions-section">
+  <div class="col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Quick Actions</h5>
+      </div>
+      <div class="card-body">
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <a href="{% url 'schedule_list' %}" class="btn btn-warning w-100">
+                    <i class="ti ti-calendar me-2"></i> Class Schedules
+                </a>
+            </div>
+            <div class="col-md-3 mb-3">
+                <a href="{% url 'subject_list' %}" class="btn btn-success w-100">
+                    <i class="ti ti-book me-2"></i> Manage Subjects
+                </a>
+            </div>
+            <div class="col-md-3 mb-3">
+                <a href="{% url 'room_list' %}" class="btn btn-info w-100">
+                    <i class="ti ti-building me-2"></i> Manage Rooms
+                </a>
+            </div>
+             <div class="col-md-3 mb-3">
+                <a href="{% url 'faculty_list' %}" class="btn btn-secondary w-100">
+                    <i class="ti ti-school me-2"></i> Manage Faculty
+                </a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main dashboard metrics -->
+<div class="row">
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total enrolled students in this semester</h6>
+        <h3 class="mb-3">{{ total_students|default:"0" }}</h3>
+        <p class="mb-0 text-muted">
+          Active this semester
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Total Faculty</h6>
+        <h3 class="mb-3">{{ total_faculty|default:"0" }}</h3>
+        <p class="mb-0 text-muted">
+          Registered instructors
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="col-md-6 col-xl-3">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="text-muted mb-3">Pending Enrollments</h6>
+        <h3 class="mb-3">{{ pending_enrollments|default:"0" }}</h3>
+        <p class="mb-0 text-muted">
+          Awaiting validation
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Charts + Recent Activity -->
+<div class="row">
+
+  <div class="col-xl-8 col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>College Statistics</h5>
+      </div>
+      <div class="card-body">
+        <div id="enrollment-chart" style="height: 300px;">
+          <p class="text-center text-muted mt-5">Chart placeholder</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-4 col-md-12">
+    <div class="card">
+      <div class="card-header">
+        <h5>Recent transactions</h5>
+      </div>
+      <div class="card-body">
+
+        {% if logs %}
+        <ul class="list-group list-group-flush">
+          {% for log in logs %}
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span>{{ log.message }}</span>
+            <small class="text-muted">{{ log.timestamp }}</small>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="text-muted text-center">No recent activity.</p>
+        {% endif %}
+
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const toggle = document.getElementById('quickActionsToggle');
+        const section = document.getElementById('quick-actions-section');
+        const storageKey = 'showQuickActions_college';
+
+        // Load state
+        const isVisible = localStorage.getItem(storageKey) !== 'false'; // Default true
+        toggle.checked = isVisible;
+        section.style.display = isVisible ? 'flex' : 'none';
+
+        toggle.addEventListener('change', function() {
+            const checked = this.checked;
+            section.style.display = checked ? 'flex' : 'none';
+            localStorage.setItem(storageKey, checked);
+        });
+    });
+</script>
+{% endblock content %}

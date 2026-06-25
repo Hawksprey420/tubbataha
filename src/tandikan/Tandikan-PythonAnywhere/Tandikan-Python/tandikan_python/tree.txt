@@ -1,0 +1,2127 @@
+Folder PATH listing for volume Nahida
+Volume serial number is 7011-FAFE
+C:.
+¦   db.sqlite3
+¦   manage.py
+¦   tree.txt
+¦   
++---Mantis-Bootstrap-1.0.0
+¦   ¦   .babelrc
+¦   ¦   .DS_Store
+¦   ¦   .gitignore
+¦   ¦   .prettierignore
+¦   ¦   .prettierrc
+¦   ¦   gulpfile.js
+¦   ¦   package-lock.json
+¦   ¦   package.json
+¦   ¦   README.md
+¦   ¦   yarn.lock
+¦   ¦   
+¦   +---.github
+¦   ¦   +---workflows
+¦   ¦           main.yml
+¦   ¦           prod.yml
+¦   ¦           
+¦   +---dist
+¦   ¦   ¦   .DS_Store
+¦   ¦   ¦   index.html
+¦   ¦   ¦   
+¦   ¦   +---application
+¦   ¦   ¦       account-profile.html
+¦   ¦   ¦       calendar.html
+¦   ¦   ¦       chat.html
+¦   ¦   ¦       cust_customer_list.html
+¦   ¦   ¦       ecom_checkout.html
+¦   ¦   ¦       ecom_product-add.html
+¦   ¦   ¦       ecom_product-details.html
+¦   ¦   ¦       ecom_product-list.html
+¦   ¦   ¦       ecom_product.html
+¦   ¦   ¦       user-card.html
+¦   ¦   ¦       user-list.html
+¦   ¦   ¦       user-profile.html
+¦   ¦   ¦       
+¦   ¦   +---assets
+¦   ¦   ¦   +---css
+¦   ¦   ¦   ¦   ¦   landing.css
+¦   ¦   ¦   ¦   ¦   style-preset.css
+¦   ¦   ¦   ¦   ¦   style.css
+¦   ¦   ¦   ¦   ¦   uikit.css
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---plugins
+¦   ¦   ¦   ¦           animate.min.css
+¦   ¦   ¦   ¦           autoFill.bootstrap5.min.css
+¦   ¦   ¦   ¦           bootstrap-slider.min.css
+¦   ¦   ¦   ¦           bootstrap-switch-button.min.css
+¦   ¦   ¦   ¦           bootstrap.min.css
+¦   ¦   ¦   ¦           buttons.bootstrap5.min.css
+¦   ¦   ¦   ¦           colReorder.bootstrap5.min.css
+¦   ¦   ¦   ¦           croppr.min.css
+¦   ¦   ¦   ¦           dataTables.bootstrap5.min.css
+¦   ¦   ¦   ¦           datepicker-bs5.min.css
+¦   ¦   ¦   ¦           dragula.min.css
+¦   ¦   ¦   ¦           dropzone.min.css
+¦   ¦   ¦   ¦           fixedColumns.bootstrap5.min.css
+¦   ¦   ¦   ¦           fixedHeader.bootstrap5.min.css
+¦   ¦   ¦   ¦           flatpickr.min.css
+¦   ¦   ¦   ¦           introjs.min.css
+¦   ¦   ¦   ¦           jsvectormap.min.css
+¦   ¦   ¦   ¦           keyTable.bootstrap5.min.css
+¦   ¦   ¦   ¦           notifier.css
+¦   ¦   ¦   ¦           nouislider.min.css
+¦   ¦   ¦   ¦           prism-coy.css
+¦   ¦   ¦   ¦           quill.bubble.css
+¦   ¦   ¦   ¦           quill.core.css
+¦   ¦   ¦   ¦           quill.snow.css
+¦   ¦   ¦   ¦           responsive.bootstrap5.min.css
+¦   ¦   ¦   ¦           rowReorder.bootstrap5.min.css
+¦   ¦   ¦   ¦           scroller.bootstrap5.min.css
+¦   ¦   ¦   ¦           select.bootstrap5.min.css
+¦   ¦   ¦   ¦           simplemde.min.css
+¦   ¦   ¦   ¦           style.css
+¦   ¦   ¦   ¦           tiny-slider.css
+¦   ¦   ¦   ¦           uppy.min.css
+¦   ¦   ¦   ¦           vanillatree.css
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---fonts
+¦   ¦   ¦   ¦   ¦   feather.css
+¦   ¦   ¦   ¦   ¦   fontawesome.css
+¦   ¦   ¦   ¦   ¦   material.css
+¦   ¦   ¦   ¦   ¦   tabler-icons.min.css
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---feather
+¦   ¦   ¦   ¦   ¦       feather.eot
+¦   ¦   ¦   ¦   ¦       feather.svg
+¦   ¦   ¦   ¦   ¦       feather.ttf
+¦   ¦   ¦   ¦   ¦       feather.woff
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---fontawesome
+¦   ¦   ¦   ¦   ¦       fa-brands-400.eot
+¦   ¦   ¦   ¦   ¦       fa-brands-400.svg
+¦   ¦   ¦   ¦   ¦       fa-brands-400.ttf
+¦   ¦   ¦   ¦   ¦       fa-brands-400.woff
+¦   ¦   ¦   ¦   ¦       fa-brands-400.woff2
+¦   ¦   ¦   ¦   ¦       fa-regular-400.eot
+¦   ¦   ¦   ¦   ¦       fa-regular-400.svg
+¦   ¦   ¦   ¦   ¦       fa-regular-400.ttf
+¦   ¦   ¦   ¦   ¦       fa-regular-400.woff
+¦   ¦   ¦   ¦   ¦       fa-regular-400.woff2
+¦   ¦   ¦   ¦   ¦       fa-solid-900.eot
+¦   ¦   ¦   ¦   ¦       fa-solid-900.svg
+¦   ¦   ¦   ¦   ¦       fa-solid-900.ttf
+¦   ¦   ¦   ¦   ¦       fa-solid-900.woff
+¦   ¦   ¦   ¦   ¦       fa-solid-900.woff2
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---inter
+¦   ¦   ¦   ¦   ¦       Inter-italic.var.woff2
+¦   ¦   ¦   ¦   ¦       Inter-roman.var.woff2
+¦   ¦   ¦   ¦   ¦       inter.css
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---material
+¦   ¦   ¦   ¦   ¦       material.woff2
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---phosphor
+¦   ¦   ¦   ¦   ¦   +---duotone
+¦   ¦   ¦   ¦   ¦           Phosphor-Duotone.svg
+¦   ¦   ¦   ¦   ¦           Phosphor-Duotone.ttf
+¦   ¦   ¦   ¦   ¦           Phosphor-Duotone.woff
+¦   ¦   ¦   ¦   ¦           selection.json
+¦   ¦   ¦   ¦   ¦           style.css
+¦   ¦   ¦   ¦   ¦           
+¦   ¦   ¦   ¦   +---tabler
+¦   ¦   ¦   ¦           tabler-icons.eot
+¦   ¦   ¦   ¦           tabler-icons.svg
+¦   ¦   ¦   ¦           tabler-icons.ttf
+¦   ¦   ¦   ¦           tabler-icons.woff
+¦   ¦   ¦   ¦           tabler-icons.woff2
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---images
+¦   ¦   ¦   ¦   ¦   favicon.svg
+¦   ¦   ¦   ¦   ¦   img-navbar-card.png
+¦   ¦   ¦   ¦   ¦   logo-dark.svg
+¦   ¦   ¦   ¦   ¦   logo-icon.svg
+¦   ¦   ¦   ¦   ¦   logo-white.svg
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---application
+¦   ¦   ¦   ¦   ¦       card-discover.png
+¦   ¦   ¦   ¦   ¦       card-master.png
+¦   ¦   ¦   ¦   ¦       card-visa.png
+¦   ¦   ¦   ¦   ¦       card.png
+¦   ¦   ¦   ¦   ¦       cod.png
+¦   ¦   ¦   ¦   ¦       completed.png
+¦   ¦   ¦   ¦   ¦       discount.png
+¦   ¦   ¦   ¦   ¦       img-catalog1.png
+¦   ¦   ¦   ¦   ¦       img-catalog2.png
+¦   ¦   ¦   ¦   ¦       img-catalog3.png
+¦   ¦   ¦   ¦   ¦       img-empty-mail.png
+¦   ¦   ¦   ¦   ¦       img-gal-1.png
+¦   ¦   ¦   ¦   ¦       img-gal-10.png
+¦   ¦   ¦   ¦   ¦       img-gal-11.png
+¦   ¦   ¦   ¦   ¦       img-gal-12.png
+¦   ¦   ¦   ¦   ¦       img-gal-2.png
+¦   ¦   ¦   ¦   ¦       img-gal-3.png
+¦   ¦   ¦   ¦   ¦       img-gal-4.png
+¦   ¦   ¦   ¦   ¦       img-gal-5.png
+¦   ¦   ¦   ¦   ¦       img-gal-6.png
+¦   ¦   ¦   ¦   ¦       img-gal-7.png
+¦   ¦   ¦   ¦   ¦       img-gal-8.png
+¦   ¦   ¦   ¦   ¦       img-gal-9.png
+¦   ¦   ¦   ¦   ¦       mastercard.png
+¦   ¦   ¦   ¦   ¦       paypal.png
+¦   ¦   ¦   ¦   ¦       prod-img-1.png
+¦   ¦   ¦   ¦   ¦       prod-img-2.png
+¦   ¦   ¦   ¦   ¦       prod-img-3.png
+¦   ¦   ¦   ¦   ¦       prod-img-4.png
+¦   ¦   ¦   ¦   ¦       prod-img-5.png
+¦   ¦   ¦   ¦   ¦       prod-img-6.png
+¦   ¦   ¦   ¦   ¦       prod-img-7.png
+¦   ¦   ¦   ¦   ¦       prod-img-8.png
+¦   ¦   ¦   ¦   ¦       prod-img-9.png
+¦   ¦   ¦   ¦   ¦       profile-back-1.png
+¦   ¦   ¦   ¦   ¦       profile-back-10.png
+¦   ¦   ¦   ¦   ¦       profile-back-11.png
+¦   ¦   ¦   ¦   ¦       profile-back-12.png
+¦   ¦   ¦   ¦   ¦       profile-back-2.png
+¦   ¦   ¦   ¦   ¦       profile-back-3.png
+¦   ¦   ¦   ¦   ¦       profile-back-4.png
+¦   ¦   ¦   ¦   ¦       profile-back-5.png
+¦   ¦   ¦   ¦   ¦       profile-back-6.png
+¦   ¦   ¦   ¦   ¦       profile-back-7.png
+¦   ¦   ¦   ¦   ¦       profile-back-8.png
+¦   ¦   ¦   ¦   ¦       profile-back-9.png
+¦   ¦   ¦   ¦   ¦       visa.png
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---authentication
+¦   ¦   ¦   ¦   ¦       facebook.svg
+¦   ¦   ¦   ¦   ¦       google.svg
+¦   ¦   ¦   ¦   ¦       img-auth-bg.svg
+¦   ¦   ¦   ¦   ¦       twitter.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---customization
+¦   ¦   ¦   ¦   ¦       container.svg
+¦   ¦   ¦   ¦   ¦       dark.svg
+¦   ¦   ¦   ¦   ¦       default.svg
+¦   ¦   ¦   ¦   ¦       mini-menu.svg
+¦   ¦   ¦   ¦   ¦       rtl.svg
+¦   ¦   ¦   ¦   ¦       theme-color.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---landing
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-1.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-2.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-3.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-4.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-5.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-6.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-7.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-8.png
+¦   ¦   ¦   ¦   ¦       bg-mockup-theme-9.png
+¦   ¦   ¦   ¦   ¦       client-01.png
+¦   ¦   ¦   ¦   ¦       client-02.png
+¦   ¦   ¦   ¦   ¦       client-03.png
+¦   ¦   ¦   ¦   ¦       client-04.png
+¦   ¦   ¦   ¦   ¦       client-05.png
+¦   ¦   ¦   ¦   ¦       img-bg-screen.svg
+¦   ¦   ¦   ¦   ¦       img-demo1.jpg
+¦   ¦   ¦   ¦   ¦       img-demo2.jpg
+¦   ¦   ¦   ¦   ¦       img-demo3.jpg
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-1.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-2.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-3.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-4.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-5.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-6.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-7.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-8.png
+¦   ¦   ¦   ¦   ¦       img-element-main-theme-9.png
+¦   ¦   ¦   ¦   ¦       img-element-msg.png
+¦   ¦   ¦   ¦   ¦       img-element-widget.png
+¦   ¦   ¦   ¦   ¦       img-feature1.svg
+¦   ¦   ¦   ¦   ¦       img-feature2.svg
+¦   ¦   ¦   ¦   ¦       img-feature3.svg
+¦   ¦   ¦   ¦   ¦       img-footer-moke-1.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-2.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-3.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-4.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-5.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-6.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-7.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-8.png
+¦   ¦   ¦   ¦   ¦       img-footer-moke-9.png
+¦   ¦   ¦   ¦   ¦       img-headertech.svg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-1.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-2.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-3.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-4.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-5.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-6.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-7.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-8.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-dark-9.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-1.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-2.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-3.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-4.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-5.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-6.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-7.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-8.jpg
+¦   ¦   ¦   ¦   ¦       img-theme-light-9.jpg
+¦   ¦   ¦   ¦   ¦       img-user1.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---light-box
+¦   ¦   ¦   ¦   ¦       l1.jpg
+¦   ¦   ¦   ¦   ¦       l2.jpg
+¦   ¦   ¦   ¦   ¦       l3.jpg
+¦   ¦   ¦   ¦   ¦       l4.jpg
+¦   ¦   ¦   ¦   ¦       l5.jpg
+¦   ¦   ¦   ¦   ¦       l6.jpg
+¦   ¦   ¦   ¦   ¦       mixin.jpg
+¦   ¦   ¦   ¦   ¦       sl1.jpg
+¦   ¦   ¦   ¦   ¦       sl2.jpg
+¦   ¦   ¦   ¦   ¦       sl3.jpg
+¦   ¦   ¦   ¦   ¦       sl4.jpg
+¦   ¦   ¦   ¦   ¦       sl5.jpg
+¦   ¦   ¦   ¦   ¦       sl6.jpg
+¦   ¦   ¦   ¦   ¦       smixin.jpg
+¦   ¦   ¦   ¦   ¦       v1.jpg
+¦   ¦   ¦   ¦   ¦       v2.jpg
+¦   ¦   ¦   ¦   ¦       v3.jpg
+¦   ¦   ¦   ¦   ¦       v4.jpg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---mega-menu
+¦   ¦   ¦   ¦   ¦       back.svg
+¦   ¦   ¦   ¦   ¦       chart.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---notification
+¦   ¦   ¦   ¦   ¦       clock-48.png
+¦   ¦   ¦   ¦   ¦       high_priority-48.png
+¦   ¦   ¦   ¦   ¦       medium_priority-48.png
+¦   ¦   ¦   ¦   ¦       ok-48.png
+¦   ¦   ¦   ¦   ¦       survey-48.png
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---pages
+¦   ¦   ¦   ¦   ¦       codedthemes-logo.svg
+¦   ¦   ¦   ¦   ¦       coming-soon.png
+¦   ¦   ¦   ¦   ¦       Error404.png
+¦   ¦   ¦   ¦   ¦       Error500.png
+¦   ¦   ¦   ¦   ¦       img-megamenu.svg
+¦   ¦   ¦   ¦   ¦       img-price-extended.svg
+¦   ¦   ¦   ¦   ¦       img-price-standard.svg
+¦   ¦   ¦   ¦   ¦       img-price-standardplus.svg
+¦   ¦   ¦   ¦   ¦       TwoCone.png
+¦   ¦   ¦   ¦   ¦       under-construction-2.svg
+¦   ¦   ¦   ¦   ¦       worldMap.png
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---profile
+¦   ¦   ¦   ¦   ¦       card.png
+¦   ¦   ¦   ¦   ¦       img-profile-bottom.svg
+¦   ¦   ¦   ¦   ¦       img-profile-top.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---slider
+¦   ¦   ¦   ¦   ¦       header-bg.07dde975.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-1.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-2.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-3.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-4.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-5.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-6.jpg
+¦   ¦   ¦   ¦   ¦       img-slide-7.jpg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---user
+¦   ¦   ¦   ¦   ¦       avatar-1.jpg
+¦   ¦   ¦   ¦   ¦       avatar-10.jpg
+¦   ¦   ¦   ¦   ¦       avatar-2.jpg
+¦   ¦   ¦   ¦   ¦       avatar-3.jpg
+¦   ¦   ¦   ¦   ¦       avatar-4.jpg
+¦   ¦   ¦   ¦   ¦       avatar-5.jpg
+¦   ¦   ¦   ¦   ¦       avatar-6.jpg
+¦   ¦   ¦   ¦   ¦       avatar-7.jpg
+¦   ¦   ¦   ¦   ¦       avatar-8.jpg
+¦   ¦   ¦   ¦   ¦       avatar-9.jpg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---widget
+¦   ¦   ¦   ¦           AUSTRALIA.jpg
+¦   ¦   ¦   ¦           BRAZIL.jpg
+¦   ¦   ¦   ¦           dashborad-1.jpg
+¦   ¦   ¦   ¦           dashborad-2.jpg
+¦   ¦   ¦   ¦           dashborad-3.jpg
+¦   ¦   ¦   ¦           GERMANY.jpg
+¦   ¦   ¦   ¦           p1.jpg
+¦   ¦   ¦   ¦           p2.jpg
+¦   ¦   ¦   ¦           p3.jpg
+¦   ¦   ¦   ¦           p4.jpg
+¦   ¦   ¦   ¦           PHONE1.jpg
+¦   ¦   ¦   ¦           PHONE2.jpg
+¦   ¦   ¦   ¦           PHONE3.jpg
+¦   ¦   ¦   ¦           PHONE4.jpg
+¦   ¦   ¦   ¦           reader.svg
+¦   ¦   ¦   ¦           target.svg
+¦   ¦   ¦   ¦           UK.jpg
+¦   ¦   ¦   ¦           USA.jpg
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---js
+¦   ¦   ¦   ¦   ¦   component.js
+¦   ¦   ¦   ¦   ¦   layout-compact.js
+¦   ¦   ¦   ¦   ¦   layout-horizontal.js
+¦   ¦   ¦   ¦   ¦   layout-tab.js
+¦   ¦   ¦   ¦   ¦   pcoded.js
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---fonts
+¦   ¦   ¦   ¦   ¦       custom-font.js
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---pages
+¦   ¦   ¦   ¦   ¦       ac-alert.js
+¦   ¦   ¦   ¦   ¦       ac-datepicker.js
+¦   ¦   ¦   ¦   ¦       ac-notification.js
+¦   ¦   ¦   ¦   ¦       ac-rangeslider.js
+¦   ¦   ¦   ¦   ¦       ac-slider.js
+¦   ¦   ¦   ¦   ¦       ac-tour.js
+¦   ¦   ¦   ¦   ¦       ac-treeview.js
+¦   ¦   ¦   ¦   ¦       calendar.js
+¦   ¦   ¦   ¦   ¦       canada.js
+¦   ¦   ¦   ¦   ¦       chart-apex.js
+¦   ¦   ¦   ¦   ¦       dashboard-analytics.js
+¦   ¦   ¦   ¦   ¦       dashboard-default.js
+¦   ¦   ¦   ¦   ¦       form-masking-custom.js
+¦   ¦   ¦   ¦   ¦       form-validation.js
+¦   ¦   ¦   ¦   ¦       iraq.js
+¦   ¦   ¦   ¦   ¦       italy.js
+¦   ¦   ¦   ¦   ¦       map-vector.js
+¦   ¦   ¦   ¦   ¦       page-croper.js
+¦   ¦   ¦   ¦   ¦       russia.js
+¦   ¦   ¦   ¦   ¦       spain.js
+¦   ¦   ¦   ¦   ¦       us-aea-en.js
+¦   ¦   ¦   ¦   ¦       us-lcc-en.js
+¦   ¦   ¦   ¦   ¦       us-merc-en.js
+¦   ¦   ¦   ¦   ¦       us-mill-en.js
+¦   ¦   ¦   ¦   ¦       w-chart.js
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---plugins
+¦   ¦   ¦   ¦       ¦   apexcharts.min.js
+¦   ¦   ¦   ¦       ¦   autoFill.bootstrap5.min.js
+¦   ¦   ¦   ¦       ¦   bootstrap-slider.min.js
+¦   ¦   ¦   ¦       ¦   bootstrap-switch-button.min.js
+¦   ¦   ¦   ¦       ¦   bootstrap.min.js
+¦   ¦   ¦   ¦       ¦   bouncer.min.js
+¦   ¦   ¦   ¦       ¦   buttons.bootstrap5.min.js
+¦   ¦   ¦   ¦       ¦   buttons.colVis.min.js
+¦   ¦   ¦   ¦       ¦   buttons.html5.min.js
+¦   ¦   ¦   ¦       ¦   buttons.print.min.js
+¦   ¦   ¦   ¦       ¦   choices.min.js
+¦   ¦   ¦   ¦       ¦   clipboard.min.js
+¦   ¦   ¦   ¦       ¦   croppr.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.autoFill.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.bootstrap5.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.buttons.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.colReorder.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.fixedColumns.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.fixedHeader.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.keyTable.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.responsive.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.rowReorder.min.js
+¦   ¦   ¦   ¦       ¦   dataTables.select.min.js
+¦   ¦   ¦   ¦       ¦   datepicker-full.min.js
+¦   ¦   ¦   ¦       ¦   dragula.min.js
+¦   ¦   ¦   ¦       ¦   dropzone-amd-module.min.js
+¦   ¦   ¦   ¦       ¦   feather.min.js
+¦   ¦   ¦   ¦       ¦   flatpickr.min.js
+¦   ¦   ¦   ¦       ¦   gmaps.min.js
+¦   ¦   ¦   ¦       ¦   imask.min.js
+¦   ¦   ¦   ¦       ¦   index.global.min.js
+¦   ¦   ¦   ¦       ¦   index.js
+¦   ¦   ¦   ¦       ¦   intro.min.js
+¦   ¦   ¦   ¦       ¦   isotope.pkgd.min.js
+¦   ¦   ¦   ¦       ¦   Jarallax.js
+¦   ¦   ¦   ¦       ¦   jquery.dataTables.min.js
+¦   ¦   ¦   ¦       ¦   jsvectormap.min.js
+¦   ¦   ¦   ¦       ¦   jszip.min.js
+¦   ¦   ¦   ¦       ¦   keyTable.bootstrap5.min.js
+¦   ¦   ¦   ¦       ¦   module.js
+¦   ¦   ¦   ¦       ¦   notifier.js
+¦   ¦   ¦   ¦       ¦   nouislider.min.js
+¦   ¦   ¦   ¦       ¦   pdfmake.min.js
+¦   ¦   ¦   ¦       ¦   popper.min.js
+¦   ¦   ¦   ¦       ¦   prism.js
+¦   ¦   ¦   ¦       ¦   quill.min.js
+¦   ¦   ¦   ¦       ¦   responsive.bootstrap5.min.js
+¦   ¦   ¦   ¦       ¦   scroller.bootstrap5.min.js
+¦   ¦   ¦   ¦       ¦   simple-datatables.js
+¦   ¦   ¦   ¦       ¦   simplebar.min.js
+¦   ¦   ¦   ¦       ¦   simplemde.min.js
+¦   ¦   ¦   ¦       ¦   sweetalert2.all.min.js
+¦   ¦   ¦   ¦       ¦   tiny-slider.js
+¦   ¦   ¦   ¦       ¦   type-ahead.min.js
+¦   ¦   ¦   ¦       ¦   uppy.min.js
+¦   ¦   ¦   ¦       ¦   vanillatree.min.js
+¦   ¦   ¦   ¦       ¦   vfs_fonts.js
+¦   ¦   ¦   ¦       ¦   wNumb.min.js
+¦   ¦   ¦   ¦       ¦   world-merc.js
+¦   ¦   ¦   ¦       ¦   world.js
+¦   ¦   ¦   ¦       ¦   wow.min.js
+¦   ¦   ¦   ¦       ¦   
+¦   ¦   ¦   ¦       +---ckeditor
+¦   ¦   ¦   ¦       ¦   +---balloon
+¦   ¦   ¦   ¦       ¦   ¦       ckeditor.js
+¦   ¦   ¦   ¦       ¦   ¦       
+¦   ¦   ¦   ¦       ¦   +---classic
+¦   ¦   ¦   ¦       ¦   ¦       ckeditor.js
+¦   ¦   ¦   ¦       ¦   ¦       
+¦   ¦   ¦   ¦       ¦   +---document
+¦   ¦   ¦   ¦       ¦   ¦       ckeditor.js
+¦   ¦   ¦   ¦       ¦   ¦       
+¦   ¦   ¦   ¦       ¦   +---inline
+¦   ¦   ¦   ¦       ¦           ckeditor.js
+¦   ¦   ¦   ¦       ¦           
+¦   ¦   ¦   ¦       +---tinymce
+¦   ¦   ¦   ¦           ¦   bower.json
+¦   ¦   ¦   ¦           ¦   CHANGELOG.md
+¦   ¦   ¦   ¦           ¦   composer.json
+¦   ¦   ¦   ¦           ¦   license.txt
+¦   ¦   ¦   ¦           ¦   package.json
+¦   ¦   ¦   ¦           ¦   README.md
+¦   ¦   ¦   ¦           ¦   tinymce.d.ts
+¦   ¦   ¦   ¦           ¦   tinymce.js
+¦   ¦   ¦   ¦           ¦   tinymce.min.js
+¦   ¦   ¦   ¦           ¦   
+¦   ¦   ¦   ¦           +---icons
+¦   ¦   ¦   ¦           ¦   +---default
+¦   ¦   ¦   ¦           ¦           icons.js
+¦   ¦   ¦   ¦           ¦           icons.min.js
+¦   ¦   ¦   ¦           ¦           index.js
+¦   ¦   ¦   ¦           ¦           
+¦   ¦   ¦   ¦           +---models
+¦   ¦   ¦   ¦           ¦   +---dom
+¦   ¦   ¦   ¦           ¦           index.js
+¦   ¦   ¦   ¦           ¦           model.js
+¦   ¦   ¦   ¦           ¦           model.min.js
+¦   ¦   ¦   ¦           ¦           
+¦   ¦   ¦   ¦           +---plugins
+¦   ¦   ¦   ¦           ¦   +---accordion
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---advlist
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---anchor
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---autolink
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---autoresize
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---autosave
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---charmap
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---code
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---codesample
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---directionality
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---emoticons
+¦   ¦   ¦   ¦           ¦   ¦   ¦   index.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦   plugin.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦   plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦   
+¦   ¦   ¦   ¦           ¦   ¦   +---js
+¦   ¦   ¦   ¦           ¦   ¦           emojiimages.js
+¦   ¦   ¦   ¦           ¦   ¦           emojiimages.min.js
+¦   ¦   ¦   ¦           ¦   ¦           emojis.js
+¦   ¦   ¦   ¦           ¦   ¦           emojis.min.js
+¦   ¦   ¦   ¦           ¦   ¦           
+¦   ¦   ¦   ¦           ¦   +---fullscreen
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---help
+¦   ¦   ¦   ¦           ¦   ¦   ¦   index.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦   plugin.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦   plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦   
+¦   ¦   ¦   ¦           ¦   ¦   +---js
+¦   ¦   ¦   ¦           ¦   ¦       +---i18n
+¦   ¦   ¦   ¦           ¦   ¦           +---keynav
+¦   ¦   ¦   ¦           ¦   ¦                   ar.js
+¦   ¦   ¦   ¦           ¦   ¦                   bg_BG.js
+¦   ¦   ¦   ¦           ¦   ¦                   ca.js
+¦   ¦   ¦   ¦           ¦   ¦                   cs.js
+¦   ¦   ¦   ¦           ¦   ¦                   da.js
+¦   ¦   ¦   ¦           ¦   ¦                   de.js
+¦   ¦   ¦   ¦           ¦   ¦                   el.js
+¦   ¦   ¦   ¦           ¦   ¦                   en.js
+¦   ¦   ¦   ¦           ¦   ¦                   es.js
+¦   ¦   ¦   ¦           ¦   ¦                   eu.js
+¦   ¦   ¦   ¦           ¦   ¦                   fa.js
+¦   ¦   ¦   ¦           ¦   ¦                   fi.js
+¦   ¦   ¦   ¦           ¦   ¦                   fr_FR.js
+¦   ¦   ¦   ¦           ¦   ¦                   he_IL.js
+¦   ¦   ¦   ¦           ¦   ¦                   hi.js
+¦   ¦   ¦   ¦           ¦   ¦                   hr.js
+¦   ¦   ¦   ¦           ¦   ¦                   hu_HU.js
+¦   ¦   ¦   ¦           ¦   ¦                   id.js
+¦   ¦   ¦   ¦           ¦   ¦                   it.js
+¦   ¦   ¦   ¦           ¦   ¦                   ja.js
+¦   ¦   ¦   ¦           ¦   ¦                   kk.js
+¦   ¦   ¦   ¦           ¦   ¦                   ko_KR.js
+¦   ¦   ¦   ¦           ¦   ¦                   ms.js
+¦   ¦   ¦   ¦           ¦   ¦                   nb_NO.js
+¦   ¦   ¦   ¦           ¦   ¦                   nl.js
+¦   ¦   ¦   ¦           ¦   ¦                   pl.js
+¦   ¦   ¦   ¦           ¦   ¦                   pt_BR.js
+¦   ¦   ¦   ¦           ¦   ¦                   pt_PT.js
+¦   ¦   ¦   ¦           ¦   ¦                   ro.js
+¦   ¦   ¦   ¦           ¦   ¦                   ru.js
+¦   ¦   ¦   ¦           ¦   ¦                   sk.js
+¦   ¦   ¦   ¦           ¦   ¦                   sl_SI.js
+¦   ¦   ¦   ¦           ¦   ¦                   sv_SE.js
+¦   ¦   ¦   ¦           ¦   ¦                   th_TH.js
+¦   ¦   ¦   ¦           ¦   ¦                   tr.js
+¦   ¦   ¦   ¦           ¦   ¦                   uk.js
+¦   ¦   ¦   ¦           ¦   ¦                   vi.js
+¦   ¦   ¦   ¦           ¦   ¦                   zh_CN.js
+¦   ¦   ¦   ¦           ¦   ¦                   zh_TW.js
+¦   ¦   ¦   ¦           ¦   ¦                   
+¦   ¦   ¦   ¦           ¦   +---image
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---importcss
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---insertdatetime
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---link
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---lists
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---media
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---nonbreaking
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---pagebreak
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---preview
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---print
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---quickbars
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---save
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---searchreplace
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---table
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---template
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---visualblocks
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---visualchars
+¦   ¦   ¦   ¦           ¦   ¦       index.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.js
+¦   ¦   ¦   ¦           ¦   ¦       plugin.min.js
+¦   ¦   ¦   ¦           ¦   ¦       
+¦   ¦   ¦   ¦           ¦   +---wordcount
+¦   ¦   ¦   ¦           ¦           index.js
+¦   ¦   ¦   ¦           ¦           plugin.js
+¦   ¦   ¦   ¦           ¦           plugin.min.js
+¦   ¦   ¦   ¦           ¦           
+¦   ¦   ¦   ¦           +---skins
+¦   ¦   ¦   ¦           ¦   +---content
+¦   ¦   ¦   ¦           ¦   ¦   +---dark
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.min.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       
+¦   ¦   ¦   ¦           ¦   ¦   +---default
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.min.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       
+¦   ¦   ¦   ¦           ¦   ¦   +---document
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.min.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       
+¦   ¦   ¦   ¦           ¦   ¦   +---tinymce-5
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.min.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       
+¦   ¦   ¦   ¦           ¦   ¦   +---tinymce-5-dark
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.js
+¦   ¦   ¦   ¦           ¦   ¦   ¦       content.min.css
+¦   ¦   ¦   ¦           ¦   ¦   ¦       
+¦   ¦   ¦   ¦           ¦   ¦   +---writer
+¦   ¦   ¦   ¦           ¦   ¦           content.css
+¦   ¦   ¦   ¦           ¦   ¦           content.js
+¦   ¦   ¦   ¦           ¦   ¦           content.min.css
+¦   ¦   ¦   ¦           ¦   ¦           
+¦   ¦   ¦   ¦           ¦   +---ui
+¦   ¦   ¦   ¦           ¦       +---oxide
+¦   ¦   ¦   ¦           ¦       ¦       content.css
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.css
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.js
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.min.css
+¦   ¦   ¦   ¦           ¦       ¦       content.js
+¦   ¦   ¦   ¦           ¦       ¦       content.min.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.js
+¦   ¦   ¦   ¦           ¦       ¦       skin.min.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.js
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.min.css
+¦   ¦   ¦   ¦           ¦       ¦       
+¦   ¦   ¦   ¦           ¦       +---oxide-dark
+¦   ¦   ¦   ¦           ¦       ¦       content.css
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.css
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.js
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.min.css
+¦   ¦   ¦   ¦           ¦       ¦       content.js
+¦   ¦   ¦   ¦           ¦       ¦       content.min.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.js
+¦   ¦   ¦   ¦           ¦       ¦       skin.min.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.js
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.min.css
+¦   ¦   ¦   ¦           ¦       ¦       
+¦   ¦   ¦   ¦           ¦       +---tinymce-5
+¦   ¦   ¦   ¦           ¦       ¦       content.css
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.css
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.js
+¦   ¦   ¦   ¦           ¦       ¦       content.inline.min.css
+¦   ¦   ¦   ¦           ¦       ¦       content.js
+¦   ¦   ¦   ¦           ¦       ¦       content.min.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.js
+¦   ¦   ¦   ¦           ¦       ¦       skin.min.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.css
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.js
+¦   ¦   ¦   ¦           ¦       ¦       skin.shadowdom.min.css
+¦   ¦   ¦   ¦           ¦       ¦       
+¦   ¦   ¦   ¦           ¦       +---tinymce-5-dark
+¦   ¦   ¦   ¦           ¦               content.css
+¦   ¦   ¦   ¦           ¦               content.inline.css
+¦   ¦   ¦   ¦           ¦               content.inline.js
+¦   ¦   ¦   ¦           ¦               content.inline.min.css
+¦   ¦   ¦   ¦           ¦               content.js
+¦   ¦   ¦   ¦           ¦               content.min.css
+¦   ¦   ¦   ¦           ¦               skin.css
+¦   ¦   ¦   ¦           ¦               skin.js
+¦   ¦   ¦   ¦           ¦               skin.min.css
+¦   ¦   ¦   ¦           ¦               skin.shadowdom.css
+¦   ¦   ¦   ¦           ¦               skin.shadowdom.js
+¦   ¦   ¦   ¦           ¦               skin.shadowdom.min.css
+¦   ¦   ¦   ¦           ¦               
+¦   ¦   ¦   ¦           +---themes
+¦   ¦   ¦   ¦               +---silver
+¦   ¦   ¦   ¦                       index.js
+¦   ¦   ¦   ¦                       theme.js
+¦   ¦   ¦   ¦                       theme.min.js
+¦   ¦   ¦   ¦                       
+¦   ¦   ¦   +---json
+¦   ¦   ¦       ¦   2500.txt
+¦   ¦   ¦       ¦   datatable.column.json
+¦   ¦   ¦       ¦   datatable.json
+¦   ¦   ¦       ¦   file-upload.php
+¦   ¦   ¦       ¦   lazy.json
+¦   ¦   ¦       ¦   root.json
+¦   ¦   ¦       ¦   
+¦   ¦   ¦       +---typehead
+¦   ¦   ¦               countries.json
+¦   ¦   ¦               movies.json
+¦   ¦   ¦               nba.json
+¦   ¦   ¦               nhl.json
+¦   ¦   ¦               
+¦   ¦   +---chart
+¦   ¦   ¦       chart-apex.html
+¦   ¦   ¦       map-vector.html
+¦   ¦   ¦       
+¦   ¦   +---dashboard
+¦   ¦   ¦       analytics.html
+¦   ¦   ¦       index.html
+¦   ¦   ¦       
+¦   ¦   +---demo
+¦   ¦   ¦       layout-compact.html
+¦   ¦   ¦       layout-horizontal.html
+¦   ¦   ¦       layout-tab.html
+¦   ¦   ¦       layout-vertical.html
+¦   ¦   ¦       
+¦   ¦   +---elements
+¦   ¦   ¦       ac_alert.html
+¦   ¦   ¦       ac_datepicker-component.html
+¦   ¦   ¦       ac_lightbox.html
+¦   ¦   ¦       ac_modal.html
+¦   ¦   ¦       ac_notification.html
+¦   ¦   ¦       ac_rangeslider.html
+¦   ¦   ¦       ac_slider.html
+¦   ¦   ¦       ac_syntax_highlighter.html
+¦   ¦   ¦       ac_tour.html
+¦   ¦   ¦       ac_treeview.html
+¦   ¦   ¦       bc_alert.html
+¦   ¦   ¦       bc_badges.html
+¦   ¦   ¦       bc_breadcrumb.html
+¦   ¦   ¦       bc_button.html
+¦   ¦   ¦       bc_card.html
+¦   ¦   ¦       bc_carousel.html
+¦   ¦   ¦       bc_collapse.html
+¦   ¦   ¦       bc_color.html
+¦   ¦   ¦       bc_dropdowns.html
+¦   ¦   ¦       bc_extra.html
+¦   ¦   ¦       bc_list-group.html
+¦   ¦   ¦       bc_modal.html
+¦   ¦   ¦       bc_offcanvas.html
+¦   ¦   ¦       bc_pagination.html
+¦   ¦   ¦       bc_progress.html
+¦   ¦   ¦       bc_spinner.html
+¦   ¦   ¦       bc_tabs.html
+¦   ¦   ¦       bc_toasts.html
+¦   ¦   ¦       bc_tooltip-popover.html
+¦   ¦   ¦       bc_typography.html
+¦   ¦   ¦       icon-custom.html
+¦   ¦   ¦       icon-feather.html
+¦   ¦   ¦       icon-fontawesome.html
+¦   ¦   ¦       icon-material.html
+¦   ¦   ¦       icon-phosphor.html
+¦   ¦   ¦       icon-tabler.html
+¦   ¦   ¦       
+¦   ¦   +---forms
+¦   ¦   ¦       editor-balloon.html
+¦   ¦   ¦       editor-classic.html
+¦   ¦   ¦       editor-document.html
+¦   ¦   ¦       editor-inline.html
+¦   ¦   ¦       file-upload.html
+¦   ¦   ¦       form-validation.html
+¦   ¦   ¦       form2_basic.html
+¦   ¦   ¦       form2_checkbox.html
+¦   ¦   ¦       form2_choices.html
+¦   ¦   ¦       form2_clipboard.html
+¦   ¦   ¦       form2_datepicker.html
+¦   ¦   ¦       form2_daterangepicker.html
+¦   ¦   ¦       form2_flu-uppy.html
+¦   ¦   ¦       form2_inputmask.html
+¦   ¦   ¦       form2_input_group.html
+¦   ¦   ¦       form2_lay-actionbars.html
+¦   ¦   ¦       form2_lay-default.html
+¦   ¦   ¦       form2_lay-multicolumn.html
+¦   ¦   ¦       form2_lay-stickyactionbars.html
+¦   ¦   ¦       form2_markdown.html
+¦   ¦   ¦       form2_megaoption.html
+¦   ¦   ¦       form2_nouislider.html
+¦   ¦   ¦       form2_quill.html
+¦   ¦   ¦       form2_radio.html
+¦   ¦   ¦       form2_recaptcha.html
+¦   ¦   ¦       form2_switch.html
+¦   ¦   ¦       form2_switchjs.html
+¦   ¦   ¦       form2_timepicker.html
+¦   ¦   ¦       form2_tinymce.html
+¦   ¦   ¦       form2_typeahead.html
+¦   ¦   ¦       form_elements.html
+¦   ¦   ¦       form_floating.html
+¦   ¦   ¦       image_crop.html
+¦   ¦   ¦       
+¦   ¦   +---layouts
+¦   ¦   ¦   ¦   breadcrumb.html
+¦   ¦   ¦   ¦   customizer.html
+¦   ¦   ¦   ¦   footer-block.html
+¦   ¦   ¦   ¦   footer-js.html
+¦   ¦   ¦   ¦   head-css.html
+¦   ¦   ¦   ¦   head-page-meta.html
+¦   ¦   ¦   ¦   header-content.html
+¦   ¦   ¦   ¦   layout-compact.html
+¦   ¦   ¦   ¦   layout-tab.html
+¦   ¦   ¦   ¦   layout-vertical.html
+¦   ¦   ¦   ¦   loader.html
+¦   ¦   ¦   ¦   menu-list.html
+¦   ¦   ¦   ¦   sidebar-compact.html
+¦   ¦   ¦   ¦   sidebar-tab.html
+¦   ¦   ¦   ¦   sidebar.html
+¦   ¦   ¦   ¦   topbar.html
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---component
+¦   ¦   ¦           component-breadcrumb.html
+¦   ¦   ¦           component-header.html
+¦   ¦   ¦           component-menu-list.html
+¦   ¦   ¦           layout-component-footer-js.html
+¦   ¦   ¦           
+¦   ¦   +---other
+¦   ¦   ¦       sample-page.html
+¦   ¦   ¦       
+¦   ¦   +---pages
+¦   ¦   ¦       check-mail.html
+¦   ¦   ¦       code-verification.html
+¦   ¦   ¦       coming-soon.html
+¦   ¦   ¦       contact-us.html
+¦   ¦   ¦       error-404.html
+¦   ¦   ¦       error-500.html
+¦   ¦   ¦       forgot-password.html
+¦   ¦   ¦       landing.html
+¦   ¦   ¦       login.html
+¦   ¦   ¦       price.html
+¦   ¦   ¦       register.html
+¦   ¦   ¦       reset-password.html
+¦   ¦   ¦       under-construction.html
+¦   ¦   ¦       
+¦   ¦   +---table
+¦   ¦   ¦       dt_advance.html
+¦   ¦   ¦       dt_api.html
+¦   ¦   ¦       dt_basic.html
+¦   ¦   ¦       dt_ext_autofill.html
+¦   ¦   ¦       dt_ext_basic_buttons.html
+¦   ¦   ¦       dt_ext_col_reorder.html
+¦   ¦   ¦       dt_ext_export_buttons.html
+¦   ¦   ¦       dt_ext_fixed_columns.html
+¦   ¦   ¦       dt_ext_fixed_header.html
+¦   ¦   ¦       dt_ext_key_table.html
+¦   ¦   ¦       dt_ext_responsive.html
+¦   ¦   ¦       dt_ext_row_reorder.html
+¦   ¦   ¦       dt_ext_scroller.html
+¦   ¦   ¦       dt_ext_select.html
+¦   ¦   ¦       dt_plugin.html
+¦   ¦   ¦       dt_sources.html
+¦   ¦   ¦       dt_styling.html
+¦   ¦   ¦       tbl_bootstrap.html
+¦   ¦   ¦       tbl_border.html
+¦   ¦   ¦       tbl_dt-add-rows.html
+¦   ¦   ¦       tbl_dt-column-manipulation.html
+¦   ¦   ¦       tbl_dt-datetime-sorting.html
+¦   ¦   ¦       tbl_dt-dynamic-import.html
+¦   ¦   ¦       tbl_dt-export.html
+¦   ¦   ¦       tbl_dt-fetch-api.html
+¦   ¦   ¦       tbl_dt-filters.html
+¦   ¦   ¦       tbl_dt-methods.html
+¦   ¦   ¦       tbl_dt-render-column-cells.html
+¦   ¦   ¦       tbl_dt-simple.html
+¦   ¦   ¦       tbl_sizing.html
+¦   ¦   ¦       tbl_styling.html
+¦   ¦   ¦       
+¦   ¦   +---widget
+¦   ¦           w_chart.html
+¦   ¦           w_data.html
+¦   ¦           w_statistics.html
+¦   ¦           
+¦   +---src
+¦       ¦   .DS_Store
+¦       ¦   
+¦       +---assets
+¦       ¦   +---fonts
+¦       ¦   ¦   ¦   feather.css
+¦       ¦   ¦   ¦   fontawesome.css
+¦       ¦   ¦   ¦   material.css
+¦       ¦   ¦   ¦   tabler-icons.min.css
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---feather
+¦       ¦   ¦   ¦       feather.eot
+¦       ¦   ¦   ¦       feather.svg
+¦       ¦   ¦   ¦       feather.ttf
+¦       ¦   ¦   ¦       feather.woff
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---fontawesome
+¦       ¦   ¦   ¦       fa-brands-400.eot
+¦       ¦   ¦   ¦       fa-brands-400.svg
+¦       ¦   ¦   ¦       fa-brands-400.ttf
+¦       ¦   ¦   ¦       fa-brands-400.woff
+¦       ¦   ¦   ¦       fa-brands-400.woff2
+¦       ¦   ¦   ¦       fa-regular-400.eot
+¦       ¦   ¦   ¦       fa-regular-400.svg
+¦       ¦   ¦   ¦       fa-regular-400.ttf
+¦       ¦   ¦   ¦       fa-regular-400.woff
+¦       ¦   ¦   ¦       fa-regular-400.woff2
+¦       ¦   ¦   ¦       fa-solid-900.eot
+¦       ¦   ¦   ¦       fa-solid-900.svg
+¦       ¦   ¦   ¦       fa-solid-900.ttf
+¦       ¦   ¦   ¦       fa-solid-900.woff
+¦       ¦   ¦   ¦       fa-solid-900.woff2
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---inter
+¦       ¦   ¦   ¦       Inter-italic.var.woff2
+¦       ¦   ¦   ¦       Inter-roman.var.woff2
+¦       ¦   ¦   ¦       inter.css
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---material
+¦       ¦   ¦   ¦       material.woff2
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---phosphor
+¦       ¦   ¦   ¦   +---duotone
+¦       ¦   ¦   ¦           Phosphor-Duotone.svg
+¦       ¦   ¦   ¦           Phosphor-Duotone.ttf
+¦       ¦   ¦   ¦           Phosphor-Duotone.woff
+¦       ¦   ¦   ¦           selection.json
+¦       ¦   ¦   ¦           style.css
+¦       ¦   ¦   ¦           
+¦       ¦   ¦   +---tabler
+¦       ¦   ¦           tabler-icons.eot
+¦       ¦   ¦           tabler-icons.svg
+¦       ¦   ¦           tabler-icons.ttf
+¦       ¦   ¦           tabler-icons.woff
+¦       ¦   ¦           tabler-icons.woff2
+¦       ¦   ¦           
+¦       ¦   +---images
+¦       ¦   ¦   ¦   favicon.svg
+¦       ¦   ¦   ¦   img-navbar-card.png
+¦       ¦   ¦   ¦   logo-dark.svg
+¦       ¦   ¦   ¦   logo-icon.svg
+¦       ¦   ¦   ¦   logo-white.svg
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---authentication
+¦       ¦   ¦   ¦       facebook.svg
+¦       ¦   ¦   ¦       google.svg
+¦       ¦   ¦   ¦       img-auth-bg.svg
+¦       ¦   ¦   ¦       twitter.svg
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---user
+¦       ¦   ¦           avatar-1.jpg
+¦       ¦   ¦           avatar-10.jpg
+¦       ¦   ¦           avatar-2.jpg
+¦       ¦   ¦           avatar-3.jpg
+¦       ¦   ¦           avatar-4.jpg
+¦       ¦   ¦           avatar-5.jpg
+¦       ¦   ¦           avatar-6.jpg
+¦       ¦   ¦           avatar-7.jpg
+¦       ¦   ¦           avatar-8.jpg
+¦       ¦   ¦           avatar-9.jpg
+¦       ¦   ¦           
+¦       ¦   +---js
+¦       ¦   ¦   ¦   pcoded.js
+¦       ¦   ¦   ¦   
+¦       ¦   ¦   +---fonts
+¦       ¦   ¦   ¦       custom-font.js
+¦       ¦   ¦   ¦       
+¦       ¦   ¦   +---pages
+¦       ¦   ¦           dashboard-default.js
+¦       ¦   ¦           
+¦       ¦   +---scss
+¦       ¦       ¦   landing.scss
+¦       ¦       ¦   style-preset.scss
+¦       ¦       ¦   style.scss
+¦       ¦       ¦   
+¦       ¦       +---settings
+¦       ¦       ¦       _bootstrap-variables.scss
+¦       ¦       ¦       _color-variables.scss
+¦       ¦       ¦       _theme-variables.scss
+¦       ¦       ¦       
+¦       ¦       +---themes
+¦       ¦           ¦   _general.scss
+¦       ¦           ¦   _generic.scss
+¦       ¦           ¦   
+¦       ¦           +---components
+¦       ¦           ¦       _avtar.scss
+¦       ¦           ¦       _badge.scss
+¦       ¦           ¦       _button.scss
+¦       ¦           ¦       _card.scss
+¦       ¦           ¦       _dropdown.scss
+¦       ¦           ¦       _form.scss
+¦       ¦           ¦       _progress.scss
+¦       ¦           ¦       _table.scss
+¦       ¦           ¦       _tabs.scss
+¦       ¦           ¦       _widget.scss
+¦       ¦           ¦       
+¦       ¦           +---layouts
+¦       ¦           ¦       _pc-common.scss
+¦       ¦           ¦       _pc-compact.scss
+¦       ¦           ¦       _pc-footer.scss
+¦       ¦           ¦       _pc-header.scss
+¦       ¦           ¦       _pc-horizontal.scss
+¦       ¦           ¦       _pc-sidebar.scss
+¦       ¦           ¦       _pc-tab.scss
+¦       ¦           ¦       _style-dark.scss
+¦       ¦           ¦       _style-rtl-utility.scss
+¦       ¦           ¦       _style-rtl.scss
+¦       ¦           ¦       
+¦       ¦           +---pages
+¦       ¦           ¦       _application.scss
+¦       ¦           ¦       _authentication.scss
+¦       ¦           ¦       _calendar.scss
+¦       ¦           ¦       _chat.scss
+¦       ¦           ¦       _e-commerce.scss
+¦       ¦           ¦       _icon-pages.scss
+¦       ¦           ¦       _mail.scss
+¦       ¦           ¦       _maintaince.scss
+¦       ¦           ¦       _pages.scss
+¦       ¦           ¦       _price.scss
+¦       ¦           ¦       _user.scss
+¦       ¦           ¦       
+¦       ¦           +---plugins
+¦       ¦                   _data-tables.scss
+¦       ¦                   _daterange.scss
+¦       ¦                   _lightbox.scss
+¦       ¦                   _modal.scss
+¦       ¦                   _notification.scss
+¦       ¦                   _perfect-scrollbar.scss
+¦       ¦                   _rangeslider.scss
+¦       ¦                   _slider.scss
+¦       ¦                   _sweatalert.scss
+¦       ¦                   _switches.scss
+¦       ¦                   _tags-input.scss
+¦       ¦                   
+¦       +---html
+¦           ¦   index.html
+¦           ¦   
+¦           +---dashboard
+¦           ¦       index.html
+¦           ¦       
+¦           +---elements
+¦           ¦       bc_color.html
+¦           ¦       bc_typography.html
+¦           ¦       icon-tabler.html
+¦           ¦       
+¦           +---layouts
+¦           ¦       breadcrumb.html
+¦           ¦       footer-block.html
+¦           ¦       footer-js.html
+¦           ¦       head-css.html
+¦           ¦       head-page-meta.html
+¦           ¦       header-content.html
+¦           ¦       layout-vertical.html
+¦           ¦       loader.html
+¦           ¦       menu-list.html
+¦           ¦       sidebar.html
+¦           ¦       topbar.html
+¦           ¦       
+¦           +---other
+¦           ¦       sample-page.html
+¦           ¦       
+¦           +---pages
+¦                   login.html
+¦                   register.html
+¦                   
++---tandikan_python
+¦   ¦   asgi.py
+¦   ¦   settings.py
+¦   ¦   urls.py
+¦   ¦   wsgi.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---__pycache__
+¦           settings.cpython-313.pyc
+¦           urls.cpython-313.pyc
+¦           wsgi.cpython-313.pyc
+¦           __init__.cpython-313.pyc
+¦           
++---tandikan_website
+    ¦   admin.py
+    ¦   apps.py
+    ¦   mixins.py
+    ¦   models.py
+    ¦   tests.py
+    ¦   urls.py
+    ¦   user_views.py
+    ¦   views.py
+    ¦   __init__.py
+    ¦   
+    +---migrations
+    ¦   ¦   0001_initial.py
+    ¦   ¦   __init__.py
+    ¦   ¦   
+    ¦   +---__pycache__
+    ¦           0001_initial.cpython-313.pyc
+    ¦           __init__.cpython-313.pyc
+    ¦           
+    +---mixins
+    ¦   ¦   auth_roles.py
+    ¦   ¦   dashboard_mixins.py
+    ¦   ¦   role_mixins.py
+    ¦   ¦   
+    ¦   +---services.py
+    +---services
+    ¦       assessment.py
+    ¦       enrollment.py
+    ¦       payments.py
+    ¦       schedule_subject_validation.py
+    ¦       table_of_fees.py
+    ¦       
+    +---static
+    ¦   +---css
+    ¦   ¦       animate.css
+    ¦   ¦       bootstrap-5.0.0-beta2.min.css
+    ¦   ¦       LineIcons.2.0.css
+    ¦   ¦       main.css
+    ¦   ¦       tiny-slider.css
+    ¦   ¦       
+    ¦   +---fonts
+    ¦   ¦       LineIcons.eot
+    ¦   ¦       LineIcons.svg
+    ¦   ¦       LineIcons.ttf
+    ¦   ¦       LineIcons.woff
+    ¦   ¦       LineIcons.woff2
+    ¦   ¦       
+    ¦   +---images
+    ¦   ¦   ¦   .DS_Store
+    ¦   ¦   ¦   common-bg.svg
+    ¦   ¦   ¦   favicon.svg
+    ¦   ¦   ¦   
+    ¦   ¦   +---about
+    ¦   ¦   ¦       .DS_Store
+    ¦   ¦   ¦       about-image.svg
+    ¦   ¦   ¦       
+    ¦   ¦   +---cta
+    ¦   ¦   ¦       .DS_Store
+    ¦   ¦   ¦       cta-image.svg
+    ¦   ¦   ¦       
+    ¦   ¦   +---footer
+    ¦   ¦   ¦       footer-shape.svg
+    ¦   ¦   ¦       
+    ¦   ¦   +---hero
+    ¦   ¦   ¦       .DS_Store
+    ¦   ¦   ¦       hero-image.svg
+    ¦   ¦   ¦       
+    ¦   ¦   +---logo
+    ¦   ¦   ¦       .DS_Store
+    ¦   ¦   ¦       logo.svg
+    ¦   ¦   ¦       
+    ¦   ¦   +---team
+    ¦   ¦   ¦       team-1.png
+    ¦   ¦   ¦       team-2.png
+    ¦   ¦   ¦       team-3.png
+    ¦   ¦   ¦       
+    ¦   ¦   +---testimonial
+    ¦   ¦           testimonial-1.png
+    ¦   ¦           testimonial-2.png
+    ¦   ¦           testimonial-3.png
+    ¦   ¦           testimonial-4.png
+    ¦   ¦           testimonial-bg.svg
+    ¦   ¦           
+    ¦   +---js
+    ¦   ¦       .DS_Store
+    ¦   ¦       bootstrap-5.0.0-beta2.min.js
+    ¦   ¦       main.js
+    ¦   ¦       polyfill.js
+    ¦   ¦       tiny-slider.js
+    ¦   ¦       wow.min.js
+    ¦   ¦       
+    ¦   +---src
+    ¦       ¦   .DS_Store
+    ¦       ¦   
+    ¦       +---assets
+    ¦           +---css
+    ¦           ¦   ¦   landing.css
+    ¦           ¦   ¦   style-preset.css
+    ¦           ¦   ¦   style.css
+    ¦           ¦   ¦   uikit.css
+    ¦           ¦   ¦   
+    ¦           ¦   +---plugins
+    ¦           ¦           animate.min.css
+    ¦           ¦           autoFill.bootstrap5.min.css
+    ¦           ¦           bootstrap-slider.min.css
+    ¦           ¦           bootstrap-switch-button.min.css
+    ¦           ¦           bootstrap.min.css
+    ¦           ¦           buttons.bootstrap5.min.css
+    ¦           ¦           colReorder.bootstrap5.min.css
+    ¦           ¦           croppr.min.css
+    ¦           ¦           dataTables.bootstrap5.min.css
+    ¦           ¦           datepicker-bs5.min.css
+    ¦           ¦           dragula.min.css
+    ¦           ¦           dropzone.min.css
+    ¦           ¦           fixedColumns.bootstrap5.min.css
+    ¦           ¦           fixedHeader.bootstrap5.min.css
+    ¦           ¦           flatpickr.min.css
+    ¦           ¦           introjs.min.css
+    ¦           ¦           jsvectormap.min.css
+    ¦           ¦           keyTable.bootstrap5.min.css
+    ¦           ¦           notifier.css
+    ¦           ¦           nouislider.min.css
+    ¦           ¦           prism-coy.css
+    ¦           ¦           quill.bubble.css
+    ¦           ¦           quill.core.css
+    ¦           ¦           quill.snow.css
+    ¦           ¦           responsive.bootstrap5.min.css
+    ¦           ¦           rowReorder.bootstrap5.min.css
+    ¦           ¦           scroller.bootstrap5.min.css
+    ¦           ¦           select.bootstrap5.min.css
+    ¦           ¦           simplemde.min.css
+    ¦           ¦           style.css
+    ¦           ¦           tiny-slider.css
+    ¦           ¦           uppy.min.css
+    ¦           ¦           vanillatree.css
+    ¦           ¦           
+    ¦           +---fonts
+    ¦           ¦   ¦   feather.css
+    ¦           ¦   ¦   fontawesome.css
+    ¦           ¦   ¦   material.css
+    ¦           ¦   ¦   tabler-icons.min.css
+    ¦           ¦   ¦   
+    ¦           ¦   +---feather
+    ¦           ¦   ¦       feather.eot
+    ¦           ¦   ¦       feather.svg
+    ¦           ¦   ¦       feather.ttf
+    ¦           ¦   ¦       feather.woff
+    ¦           ¦   ¦       
+    ¦           ¦   +---fontawesome
+    ¦           ¦   ¦       fa-brands-400.eot
+    ¦           ¦   ¦       fa-brands-400.svg
+    ¦           ¦   ¦       fa-brands-400.ttf
+    ¦           ¦   ¦       fa-brands-400.woff
+    ¦           ¦   ¦       fa-brands-400.woff2
+    ¦           ¦   ¦       fa-regular-400.eot
+    ¦           ¦   ¦       fa-regular-400.svg
+    ¦           ¦   ¦       fa-regular-400.ttf
+    ¦           ¦   ¦       fa-regular-400.woff
+    ¦           ¦   ¦       fa-regular-400.woff2
+    ¦           ¦   ¦       fa-solid-900.eot
+    ¦           ¦   ¦       fa-solid-900.svg
+    ¦           ¦   ¦       fa-solid-900.ttf
+    ¦           ¦   ¦       fa-solid-900.woff
+    ¦           ¦   ¦       fa-solid-900.woff2
+    ¦           ¦   ¦       
+    ¦           ¦   +---inter
+    ¦           ¦   ¦       Inter-italic.var.woff2
+    ¦           ¦   ¦       Inter-roman.var.woff2
+    ¦           ¦   ¦       inter.css
+    ¦           ¦   ¦       
+    ¦           ¦   +---material
+    ¦           ¦   ¦       material.woff2
+    ¦           ¦   ¦       
+    ¦           ¦   +---phosphor
+    ¦           ¦   ¦   +---duotone
+    ¦           ¦   ¦           Phosphor-Duotone.svg
+    ¦           ¦   ¦           Phosphor-Duotone.ttf
+    ¦           ¦   ¦           Phosphor-Duotone.woff
+    ¦           ¦   ¦           selection.json
+    ¦           ¦   ¦           style.css
+    ¦           ¦   ¦           
+    ¦           ¦   +---tabler
+    ¦           ¦           tabler-icons.eot
+    ¦           ¦           tabler-icons.svg
+    ¦           ¦           tabler-icons.ttf
+    ¦           ¦           tabler-icons.woff
+    ¦           ¦           tabler-icons.woff2
+    ¦           ¦           
+    ¦           +---images
+    ¦           ¦   ¦   favicon.svg
+    ¦           ¦   ¦   img-navbar-card.png
+    ¦           ¦   ¦   logo-dark.svg
+    ¦           ¦   ¦   logo-icon.svg
+    ¦           ¦   ¦   logo-white.svg
+    ¦           ¦   ¦   
+    ¦           ¦   +---application
+    ¦           ¦   ¦       card-discover.png
+    ¦           ¦   ¦       card-master.png
+    ¦           ¦   ¦       card-visa.png
+    ¦           ¦   ¦       card.png
+    ¦           ¦   ¦       cod.png
+    ¦           ¦   ¦       completed.png
+    ¦           ¦   ¦       discount.png
+    ¦           ¦   ¦       img-catalog1.png
+    ¦           ¦   ¦       img-catalog2.png
+    ¦           ¦   ¦       img-catalog3.png
+    ¦           ¦   ¦       img-empty-mail.png
+    ¦           ¦   ¦       img-gal-1.png
+    ¦           ¦   ¦       img-gal-10.png
+    ¦           ¦   ¦       img-gal-11.png
+    ¦           ¦   ¦       img-gal-12.png
+    ¦           ¦   ¦       img-gal-2.png
+    ¦           ¦   ¦       img-gal-3.png
+    ¦           ¦   ¦       img-gal-4.png
+    ¦           ¦   ¦       img-gal-5.png
+    ¦           ¦   ¦       img-gal-6.png
+    ¦           ¦   ¦       img-gal-7.png
+    ¦           ¦   ¦       img-gal-8.png
+    ¦           ¦   ¦       img-gal-9.png
+    ¦           ¦   ¦       mastercard.png
+    ¦           ¦   ¦       paypal.png
+    ¦           ¦   ¦       prod-img-1.png
+    ¦           ¦   ¦       prod-img-2.png
+    ¦           ¦   ¦       prod-img-3.png
+    ¦           ¦   ¦       prod-img-4.png
+    ¦           ¦   ¦       prod-img-5.png
+    ¦           ¦   ¦       prod-img-6.png
+    ¦           ¦   ¦       prod-img-7.png
+    ¦           ¦   ¦       prod-img-8.png
+    ¦           ¦   ¦       prod-img-9.png
+    ¦           ¦   ¦       profile-back-1.png
+    ¦           ¦   ¦       profile-back-10.png
+    ¦           ¦   ¦       profile-back-11.png
+    ¦           ¦   ¦       profile-back-12.png
+    ¦           ¦   ¦       profile-back-2.png
+    ¦           ¦   ¦       profile-back-3.png
+    ¦           ¦   ¦       profile-back-4.png
+    ¦           ¦   ¦       profile-back-5.png
+    ¦           ¦   ¦       profile-back-6.png
+    ¦           ¦   ¦       profile-back-7.png
+    ¦           ¦   ¦       profile-back-8.png
+    ¦           ¦   ¦       profile-back-9.png
+    ¦           ¦   ¦       visa.png
+    ¦           ¦   ¦       
+    ¦           ¦   +---authentication
+    ¦           ¦   ¦       facebook.svg
+    ¦           ¦   ¦       google.svg
+    ¦           ¦   ¦       img-auth-bg.svg
+    ¦           ¦   ¦       twitter.svg
+    ¦           ¦   ¦       
+    ¦           ¦   +---customization
+    ¦           ¦   ¦       container.svg
+    ¦           ¦   ¦       dark.svg
+    ¦           ¦   ¦       default.svg
+    ¦           ¦   ¦       mini-menu.svg
+    ¦           ¦   ¦       rtl.svg
+    ¦           ¦   ¦       theme-color.svg
+    ¦           ¦   ¦       
+    ¦           ¦   +---landing
+    ¦           ¦   ¦       bg-mockup-theme-1.png
+    ¦           ¦   ¦       bg-mockup-theme-2.png
+    ¦           ¦   ¦       bg-mockup-theme-3.png
+    ¦           ¦   ¦       bg-mockup-theme-4.png
+    ¦           ¦   ¦       bg-mockup-theme-5.png
+    ¦           ¦   ¦       bg-mockup-theme-6.png
+    ¦           ¦   ¦       bg-mockup-theme-7.png
+    ¦           ¦   ¦       bg-mockup-theme-8.png
+    ¦           ¦   ¦       bg-mockup-theme-9.png
+    ¦           ¦   ¦       client-01.png
+    ¦           ¦   ¦       client-02.png
+    ¦           ¦   ¦       client-03.png
+    ¦           ¦   ¦       client-04.png
+    ¦           ¦   ¦       client-05.png
+    ¦           ¦   ¦       img-bg-screen.svg
+    ¦           ¦   ¦       img-demo1.jpg
+    ¦           ¦   ¦       img-demo2.jpg
+    ¦           ¦   ¦       img-demo3.jpg
+    ¦           ¦   ¦       img-element-main-theme-1.png
+    ¦           ¦   ¦       img-element-main-theme-2.png
+    ¦           ¦   ¦       img-element-main-theme-3.png
+    ¦           ¦   ¦       img-element-main-theme-4.png
+    ¦           ¦   ¦       img-element-main-theme-5.png
+    ¦           ¦   ¦       img-element-main-theme-6.png
+    ¦           ¦   ¦       img-element-main-theme-7.png
+    ¦           ¦   ¦       img-element-main-theme-8.png
+    ¦           ¦   ¦       img-element-main-theme-9.png
+    ¦           ¦   ¦       img-element-msg.png
+    ¦           ¦   ¦       img-element-widget.png
+    ¦           ¦   ¦       img-feature1.svg
+    ¦           ¦   ¦       img-feature2.svg
+    ¦           ¦   ¦       img-feature3.svg
+    ¦           ¦   ¦       img-footer-moke-1.png
+    ¦           ¦   ¦       img-footer-moke-2.png
+    ¦           ¦   ¦       img-footer-moke-3.png
+    ¦           ¦   ¦       img-footer-moke-4.png
+    ¦           ¦   ¦       img-footer-moke-5.png
+    ¦           ¦   ¦       img-footer-moke-6.png
+    ¦           ¦   ¦       img-footer-moke-7.png
+    ¦           ¦   ¦       img-footer-moke-8.png
+    ¦           ¦   ¦       img-footer-moke-9.png
+    ¦           ¦   ¦       img-headertech.svg
+    ¦           ¦   ¦       img-theme-dark-1.jpg
+    ¦           ¦   ¦       img-theme-dark-2.jpg
+    ¦           ¦   ¦       img-theme-dark-3.jpg
+    ¦           ¦   ¦       img-theme-dark-4.jpg
+    ¦           ¦   ¦       img-theme-dark-5.jpg
+    ¦           ¦   ¦       img-theme-dark-6.jpg
+    ¦           ¦   ¦       img-theme-dark-7.jpg
+    ¦           ¦   ¦       img-theme-dark-8.jpg
+    ¦           ¦   ¦       img-theme-dark-9.jpg
+    ¦           ¦   ¦       img-theme-light-1.jpg
+    ¦           ¦   ¦       img-theme-light-2.jpg
+    ¦           ¦   ¦       img-theme-light-3.jpg
+    ¦           ¦   ¦       img-theme-light-4.jpg
+    ¦           ¦   ¦       img-theme-light-5.jpg
+    ¦           ¦   ¦       img-theme-light-6.jpg
+    ¦           ¦   ¦       img-theme-light-7.jpg
+    ¦           ¦   ¦       img-theme-light-8.jpg
+    ¦           ¦   ¦       img-theme-light-9.jpg
+    ¦           ¦   ¦       img-user1.svg
+    ¦           ¦   ¦       
+    ¦           ¦   +---light-box
+    ¦           ¦   ¦       l1.jpg
+    ¦           ¦   ¦       l2.jpg
+    ¦           ¦   ¦       l3.jpg
+    ¦           ¦   ¦       l4.jpg
+    ¦           ¦   ¦       l5.jpg
+    ¦           ¦   ¦       l6.jpg
+    ¦           ¦   ¦       mixin.jpg
+    ¦           ¦   ¦       sl1.jpg
+    ¦           ¦   ¦       sl2.jpg
+    ¦           ¦   ¦       sl3.jpg
+    ¦           ¦   ¦       sl4.jpg
+    ¦           ¦   ¦       sl5.jpg
+    ¦           ¦   ¦       sl6.jpg
+    ¦           ¦   ¦       smixin.jpg
+    ¦           ¦   ¦       v1.jpg
+    ¦           ¦   ¦       v2.jpg
+    ¦           ¦   ¦       v3.jpg
+    ¦           ¦   ¦       v4.jpg
+    ¦           ¦   ¦       
+    ¦           ¦   +---mega-menu
+    ¦           ¦   ¦       back.svg
+    ¦           ¦   ¦       chart.svg
+    ¦           ¦   ¦       
+    ¦           ¦   +---notification
+    ¦           ¦   ¦       clock-48.png
+    ¦           ¦   ¦       high_priority-48.png
+    ¦           ¦   ¦       medium_priority-48.png
+    ¦           ¦   ¦       ok-48.png
+    ¦           ¦   ¦       survey-48.png
+    ¦           ¦   ¦       
+    ¦           ¦   +---pages
+    ¦           ¦   ¦       codedthemes-logo.svg
+    ¦           ¦   ¦       coming-soon.png
+    ¦           ¦   ¦       Error404.png
+    ¦           ¦   ¦       Error500.png
+    ¦           ¦   ¦       img-megamenu.svg
+    ¦           ¦   ¦       img-price-extended.svg
+    ¦           ¦   ¦       img-price-standard.svg
+    ¦           ¦   ¦       img-price-standardplus.svg
+    ¦           ¦   ¦       TwoCone.png
+    ¦           ¦   ¦       under-construction-2.svg
+    ¦           ¦   ¦       worldMap.png
+    ¦           ¦   ¦       
+    ¦           ¦   +---profile
+    ¦           ¦   ¦       card.png
+    ¦           ¦   ¦       img-profile-bottom.svg
+    ¦           ¦   ¦       img-profile-top.svg
+    ¦           ¦   ¦       
+    ¦           ¦   +---slider
+    ¦           ¦   ¦       header-bg.07dde975.jpg
+    ¦           ¦   ¦       img-slide-1.jpg
+    ¦           ¦   ¦       img-slide-2.jpg
+    ¦           ¦   ¦       img-slide-3.jpg
+    ¦           ¦   ¦       img-slide-4.jpg
+    ¦           ¦   ¦       img-slide-5.jpg
+    ¦           ¦   ¦       img-slide-6.jpg
+    ¦           ¦   ¦       img-slide-7.jpg
+    ¦           ¦   ¦       
+    ¦           ¦   +---user
+    ¦           ¦   ¦       avatar-1.jpg
+    ¦           ¦   ¦       avatar-10.jpg
+    ¦           ¦   ¦       avatar-2.jpg
+    ¦           ¦   ¦       avatar-3.jpg
+    ¦           ¦   ¦       avatar-4.jpg
+    ¦           ¦   ¦       avatar-5.jpg
+    ¦           ¦   ¦       avatar-6.jpg
+    ¦           ¦   ¦       avatar-7.jpg
+    ¦           ¦   ¦       avatar-8.jpg
+    ¦           ¦   ¦       avatar-9.jpg
+    ¦           ¦   ¦       
+    ¦           ¦   +---widget
+    ¦           ¦           AUSTRALIA.jpg
+    ¦           ¦           BRAZIL.jpg
+    ¦           ¦           dashborad-1.jpg
+    ¦           ¦           dashborad-2.jpg
+    ¦           ¦           dashborad-3.jpg
+    ¦           ¦           GERMANY.jpg
+    ¦           ¦           p1.jpg
+    ¦           ¦           p2.jpg
+    ¦           ¦           p3.jpg
+    ¦           ¦           p4.jpg
+    ¦           ¦           PHONE1.jpg
+    ¦           ¦           PHONE2.jpg
+    ¦           ¦           PHONE3.jpg
+    ¦           ¦           PHONE4.jpg
+    ¦           ¦           reader.svg
+    ¦           ¦           target.svg
+    ¦           ¦           UK.jpg
+    ¦           ¦           USA.jpg
+    ¦           ¦           
+    ¦           +---js
+    ¦           ¦   ¦   component.js
+    ¦           ¦   ¦   layout-compact.js
+    ¦           ¦   ¦   layout-horizontal.js
+    ¦           ¦   ¦   layout-tab.js
+    ¦           ¦   ¦   pcoded.js
+    ¦           ¦   ¦   
+    ¦           ¦   +---fonts
+    ¦           ¦   ¦       custom-font.js
+    ¦           ¦   ¦       
+    ¦           ¦   +---pages
+    ¦           ¦   ¦       ac-alert.js
+    ¦           ¦   ¦       ac-datepicker.js
+    ¦           ¦   ¦       ac-notification.js
+    ¦           ¦   ¦       ac-rangeslider.js
+    ¦           ¦   ¦       ac-slider.js
+    ¦           ¦   ¦       ac-tour.js
+    ¦           ¦   ¦       ac-treeview.js
+    ¦           ¦   ¦       calendar.js
+    ¦           ¦   ¦       canada.js
+    ¦           ¦   ¦       chart-apex.js
+    ¦           ¦   ¦       dashboard-analytics.js
+    ¦           ¦   ¦       dashboard-default.js
+    ¦           ¦   ¦       form-masking-custom.js
+    ¦           ¦   ¦       form-validation.js
+    ¦           ¦   ¦       iraq.js
+    ¦           ¦   ¦       italy.js
+    ¦           ¦   ¦       map-vector.js
+    ¦           ¦   ¦       page-croper.js
+    ¦           ¦   ¦       russia.js
+    ¦           ¦   ¦       spain.js
+    ¦           ¦   ¦       us-aea-en.js
+    ¦           ¦   ¦       us-lcc-en.js
+    ¦           ¦   ¦       us-merc-en.js
+    ¦           ¦   ¦       us-mill-en.js
+    ¦           ¦   ¦       w-chart.js
+    ¦           ¦   ¦       
+    ¦           ¦   +---plugins
+    ¦           ¦       ¦   apexcharts.min.js
+    ¦           ¦       ¦   autoFill.bootstrap5.min.js
+    ¦           ¦       ¦   bootstrap-slider.min.js
+    ¦           ¦       ¦   bootstrap-switch-button.min.js
+    ¦           ¦       ¦   bootstrap.min.js
+    ¦           ¦       ¦   bouncer.min.js
+    ¦           ¦       ¦   buttons.bootstrap5.min.js
+    ¦           ¦       ¦   buttons.colVis.min.js
+    ¦           ¦       ¦   buttons.html5.min.js
+    ¦           ¦       ¦   buttons.print.min.js
+    ¦           ¦       ¦   choices.min.js
+    ¦           ¦       ¦   clipboard.min.js
+    ¦           ¦       ¦   croppr.min.js
+    ¦           ¦       ¦   dataTables.autoFill.min.js
+    ¦           ¦       ¦   dataTables.bootstrap5.min.js
+    ¦           ¦       ¦   dataTables.buttons.min.js
+    ¦           ¦       ¦   dataTables.colReorder.min.js
+    ¦           ¦       ¦   dataTables.fixedColumns.min.js
+    ¦           ¦       ¦   dataTables.fixedHeader.min.js
+    ¦           ¦       ¦   dataTables.keyTable.min.js
+    ¦           ¦       ¦   dataTables.responsive.min.js
+    ¦           ¦       ¦   dataTables.rowReorder.min.js
+    ¦           ¦       ¦   dataTables.select.min.js
+    ¦           ¦       ¦   datepicker-full.min.js
+    ¦           ¦       ¦   dragula.min.js
+    ¦           ¦       ¦   dropzone-amd-module.min.js
+    ¦           ¦       ¦   feather.min.js
+    ¦           ¦       ¦   flatpickr.min.js
+    ¦           ¦       ¦   gmaps.min.js
+    ¦           ¦       ¦   imask.min.js
+    ¦           ¦       ¦   index.global.min.js
+    ¦           ¦       ¦   index.js
+    ¦           ¦       ¦   intro.min.js
+    ¦           ¦       ¦   isotope.pkgd.min.js
+    ¦           ¦       ¦   Jarallax.js
+    ¦           ¦       ¦   jquery.dataTables.min.js
+    ¦           ¦       ¦   jsvectormap.min.js
+    ¦           ¦       ¦   jszip.min.js
+    ¦           ¦       ¦   keyTable.bootstrap5.min.js
+    ¦           ¦       ¦   module.js
+    ¦           ¦       ¦   notifier.js
+    ¦           ¦       ¦   nouislider.min.js
+    ¦           ¦       ¦   pdfmake.min.js
+    ¦           ¦       ¦   popper.min.js
+    ¦           ¦       ¦   prism.js
+    ¦           ¦       ¦   quill.min.js
+    ¦           ¦       ¦   responsive.bootstrap5.min.js
+    ¦           ¦       ¦   scroller.bootstrap5.min.js
+    ¦           ¦       ¦   simple-datatables.js
+    ¦           ¦       ¦   simplebar.min.js
+    ¦           ¦       ¦   simplemde.min.js
+    ¦           ¦       ¦   sweetalert2.all.min.js
+    ¦           ¦       ¦   tiny-slider.js
+    ¦           ¦       ¦   type-ahead.min.js
+    ¦           ¦       ¦   uppy.min.js
+    ¦           ¦       ¦   vanillatree.min.js
+    ¦           ¦       ¦   vfs_fonts.js
+    ¦           ¦       ¦   wNumb.min.js
+    ¦           ¦       ¦   world-merc.js
+    ¦           ¦       ¦   world.js
+    ¦           ¦       ¦   wow.min.js
+    ¦           ¦       ¦   
+    ¦           ¦       +---ckeditor
+    ¦           ¦       ¦   +---balloon
+    ¦           ¦       ¦   ¦       ckeditor.js
+    ¦           ¦       ¦   ¦       
+    ¦           ¦       ¦   +---classic
+    ¦           ¦       ¦   ¦       ckeditor.js
+    ¦           ¦       ¦   ¦       
+    ¦           ¦       ¦   +---document
+    ¦           ¦       ¦   ¦       ckeditor.js
+    ¦           ¦       ¦   ¦       
+    ¦           ¦       ¦   +---inline
+    ¦           ¦       ¦           ckeditor.js
+    ¦           ¦       ¦           
+    ¦           ¦       +---tinymce
+    ¦           ¦           ¦   bower.json
+    ¦           ¦           ¦   CHANGELOG.md
+    ¦           ¦           ¦   composer.json
+    ¦           ¦           ¦   license.txt
+    ¦           ¦           ¦   package.json
+    ¦           ¦           ¦   README.md
+    ¦           ¦           ¦   tinymce.d.ts
+    ¦           ¦           ¦   tinymce.js
+    ¦           ¦           ¦   tinymce.min.js
+    ¦           ¦           ¦   
+    ¦           ¦           +---icons
+    ¦           ¦           ¦   +---default
+    ¦           ¦           ¦           icons.js
+    ¦           ¦           ¦           icons.min.js
+    ¦           ¦           ¦           index.js
+    ¦           ¦           ¦           
+    ¦           ¦           +---models
+    ¦           ¦           ¦   +---dom
+    ¦           ¦           ¦           index.js
+    ¦           ¦           ¦           model.js
+    ¦           ¦           ¦           model.min.js
+    ¦           ¦           ¦           
+    ¦           ¦           +---plugins
+    ¦           ¦           ¦   +---accordion
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---advlist
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---anchor
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---autolink
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---autoresize
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---autosave
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---charmap
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---code
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---codesample
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---directionality
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---emoticons
+    ¦           ¦           ¦   ¦   ¦   index.js
+    ¦           ¦           ¦   ¦   ¦   plugin.js
+    ¦           ¦           ¦   ¦   ¦   plugin.min.js
+    ¦           ¦           ¦   ¦   ¦   
+    ¦           ¦           ¦   ¦   +---js
+    ¦           ¦           ¦   ¦           emojiimages.js
+    ¦           ¦           ¦   ¦           emojiimages.min.js
+    ¦           ¦           ¦   ¦           emojis.js
+    ¦           ¦           ¦   ¦           emojis.min.js
+    ¦           ¦           ¦   ¦           
+    ¦           ¦           ¦   +---fullscreen
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---help
+    ¦           ¦           ¦   ¦   ¦   index.js
+    ¦           ¦           ¦   ¦   ¦   plugin.js
+    ¦           ¦           ¦   ¦   ¦   plugin.min.js
+    ¦           ¦           ¦   ¦   ¦   
+    ¦           ¦           ¦   ¦   +---js
+    ¦           ¦           ¦   ¦       +---i18n
+    ¦           ¦           ¦   ¦           +---keynav
+    ¦           ¦           ¦   ¦                   ar.js
+    ¦           ¦           ¦   ¦                   bg_BG.js
+    ¦           ¦           ¦   ¦                   ca.js
+    ¦           ¦           ¦   ¦                   cs.js
+    ¦           ¦           ¦   ¦                   da.js
+    ¦           ¦           ¦   ¦                   de.js
+    ¦           ¦           ¦   ¦                   el.js
+    ¦           ¦           ¦   ¦                   en.js
+    ¦           ¦           ¦   ¦                   es.js
+    ¦           ¦           ¦   ¦                   eu.js
+    ¦           ¦           ¦   ¦                   fa.js
+    ¦           ¦           ¦   ¦                   fi.js
+    ¦           ¦           ¦   ¦                   fr_FR.js
+    ¦           ¦           ¦   ¦                   he_IL.js
+    ¦           ¦           ¦   ¦                   hi.js
+    ¦           ¦           ¦   ¦                   hr.js
+    ¦           ¦           ¦   ¦                   hu_HU.js
+    ¦           ¦           ¦   ¦                   id.js
+    ¦           ¦           ¦   ¦                   it.js
+    ¦           ¦           ¦   ¦                   ja.js
+    ¦           ¦           ¦   ¦                   kk.js
+    ¦           ¦           ¦   ¦                   ko_KR.js
+    ¦           ¦           ¦   ¦                   ms.js
+    ¦           ¦           ¦   ¦                   nb_NO.js
+    ¦           ¦           ¦   ¦                   nl.js
+    ¦           ¦           ¦   ¦                   pl.js
+    ¦           ¦           ¦   ¦                   pt_BR.js
+    ¦           ¦           ¦   ¦                   pt_PT.js
+    ¦           ¦           ¦   ¦                   ro.js
+    ¦           ¦           ¦   ¦                   ru.js
+    ¦           ¦           ¦   ¦                   sk.js
+    ¦           ¦           ¦   ¦                   sl_SI.js
+    ¦           ¦           ¦   ¦                   sv_SE.js
+    ¦           ¦           ¦   ¦                   th_TH.js
+    ¦           ¦           ¦   ¦                   tr.js
+    ¦           ¦           ¦   ¦                   uk.js
+    ¦           ¦           ¦   ¦                   vi.js
+    ¦           ¦           ¦   ¦                   zh_CN.js
+    ¦           ¦           ¦   ¦                   zh_TW.js
+    ¦           ¦           ¦   ¦                   
+    ¦           ¦           ¦   +---image
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---importcss
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---insertdatetime
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---link
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---lists
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---media
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---nonbreaking
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---pagebreak
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---preview
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---print
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---quickbars
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---save
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---searchreplace
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---table
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---template
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---visualblocks
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---visualchars
+    ¦           ¦           ¦   ¦       index.js
+    ¦           ¦           ¦   ¦       plugin.js
+    ¦           ¦           ¦   ¦       plugin.min.js
+    ¦           ¦           ¦   ¦       
+    ¦           ¦           ¦   +---wordcount
+    ¦           ¦           ¦           index.js
+    ¦           ¦           ¦           plugin.js
+    ¦           ¦           ¦           plugin.min.js
+    ¦           ¦           ¦           
+    ¦           ¦           +---skins
+    ¦           ¦           ¦   +---content
+    ¦           ¦           ¦   ¦   +---dark
+    ¦           ¦           ¦   ¦   ¦       content.css
+    ¦           ¦           ¦   ¦   ¦       content.js
+    ¦           ¦           ¦   ¦   ¦       content.min.css
+    ¦           ¦           ¦   ¦   ¦       
+    ¦           ¦           ¦   ¦   +---default
+    ¦           ¦           ¦   ¦   ¦       content.css
+    ¦           ¦           ¦   ¦   ¦       content.js
+    ¦           ¦           ¦   ¦   ¦       content.min.css
+    ¦           ¦           ¦   ¦   ¦       
+    ¦           ¦           ¦   ¦   +---document
+    ¦           ¦           ¦   ¦   ¦       content.css
+    ¦           ¦           ¦   ¦   ¦       content.js
+    ¦           ¦           ¦   ¦   ¦       content.min.css
+    ¦           ¦           ¦   ¦   ¦       
+    ¦           ¦           ¦   ¦   +---tinymce-5
+    ¦           ¦           ¦   ¦   ¦       content.css
+    ¦           ¦           ¦   ¦   ¦       content.js
+    ¦           ¦           ¦   ¦   ¦       content.min.css
+    ¦           ¦           ¦   ¦   ¦       
+    ¦           ¦           ¦   ¦   +---tinymce-5-dark
+    ¦           ¦           ¦   ¦   ¦       content.css
+    ¦           ¦           ¦   ¦   ¦       content.js
+    ¦           ¦           ¦   ¦   ¦       content.min.css
+    ¦           ¦           ¦   ¦   ¦       
+    ¦           ¦           ¦   ¦   +---writer
+    ¦           ¦           ¦   ¦           content.css
+    ¦           ¦           ¦   ¦           content.js
+    ¦           ¦           ¦   ¦           content.min.css
+    ¦           ¦           ¦   ¦           
+    ¦           ¦           ¦   +---ui
+    ¦           ¦           ¦       +---oxide
+    ¦           ¦           ¦       ¦       content.css
+    ¦           ¦           ¦       ¦       content.inline.css
+    ¦           ¦           ¦       ¦       content.inline.js
+    ¦           ¦           ¦       ¦       content.inline.min.css
+    ¦           ¦           ¦       ¦       content.js
+    ¦           ¦           ¦       ¦       content.min.css
+    ¦           ¦           ¦       ¦       skin.css
+    ¦           ¦           ¦       ¦       skin.js
+    ¦           ¦           ¦       ¦       skin.min.css
+    ¦           ¦           ¦       ¦       skin.shadowdom.css
+    ¦           ¦           ¦       ¦       skin.shadowdom.js
+    ¦           ¦           ¦       ¦       skin.shadowdom.min.css
+    ¦           ¦           ¦       ¦       
+    ¦           ¦           ¦       +---oxide-dark
+    ¦           ¦           ¦       ¦       content.css
+    ¦           ¦           ¦       ¦       content.inline.css
+    ¦           ¦           ¦       ¦       content.inline.js
+    ¦           ¦           ¦       ¦       content.inline.min.css
+    ¦           ¦           ¦       ¦       content.js
+    ¦           ¦           ¦       ¦       content.min.css
+    ¦           ¦           ¦       ¦       skin.css
+    ¦           ¦           ¦       ¦       skin.js
+    ¦           ¦           ¦       ¦       skin.min.css
+    ¦           ¦           ¦       ¦       skin.shadowdom.css
+    ¦           ¦           ¦       ¦       skin.shadowdom.js
+    ¦           ¦           ¦       ¦       skin.shadowdom.min.css
+    ¦           ¦           ¦       ¦       
+    ¦           ¦           ¦       +---tinymce-5
+    ¦           ¦           ¦       ¦       content.css
+    ¦           ¦           ¦       ¦       content.inline.css
+    ¦           ¦           ¦       ¦       content.inline.js
+    ¦           ¦           ¦       ¦       content.inline.min.css
+    ¦           ¦           ¦       ¦       content.js
+    ¦           ¦           ¦       ¦       content.min.css
+    ¦           ¦           ¦       ¦       skin.css
+    ¦           ¦           ¦       ¦       skin.js
+    ¦           ¦           ¦       ¦       skin.min.css
+    ¦           ¦           ¦       ¦       skin.shadowdom.css
+    ¦           ¦           ¦       ¦       skin.shadowdom.js
+    ¦           ¦           ¦       ¦       skin.shadowdom.min.css
+    ¦           ¦           ¦       ¦       
+    ¦           ¦           ¦       +---tinymce-5-dark
+    ¦           ¦           ¦               content.css
+    ¦           ¦           ¦               content.inline.css
+    ¦           ¦           ¦               content.inline.js
+    ¦           ¦           ¦               content.inline.min.css
+    ¦           ¦           ¦               content.js
+    ¦           ¦           ¦               content.min.css
+    ¦           ¦           ¦               skin.css
+    ¦           ¦           ¦               skin.js
+    ¦           ¦           ¦               skin.min.css
+    ¦           ¦           ¦               skin.shadowdom.css
+    ¦           ¦           ¦               skin.shadowdom.js
+    ¦           ¦           ¦               skin.shadowdom.min.css
+    ¦           ¦           ¦               
+    ¦           ¦           +---themes
+    ¦           ¦               +---silver
+    ¦           ¦                       index.js
+    ¦           ¦                       theme.js
+    ¦           ¦                       theme.min.js
+    ¦           ¦                       
+    ¦           +---json
+    ¦               ¦   2500.txt
+    ¦               ¦   datatable.column.json
+    ¦               ¦   datatable.json
+    ¦               ¦   file-upload.php
+    ¦               ¦   lazy.json
+    ¦               ¦   root.json
+    ¦               ¦   
+    ¦               +---typehead
+    ¦                       countries.json
+    ¦                       movies.json
+    ¦                       nba.json
+    ¦                       nhl.json
+    ¦                       
+    +---templates
+    ¦   ¦   admin_base.html
+    ¦   ¦   cashier_base.html
+    ¦   ¦   college_base.html
+    ¦   ¦   faculty_base.html
+    ¦   ¦   registrar_base.html
+    ¦   ¦   student_base.html
+    ¦   ¦   
+    ¦   +---shared_templates
+    ¦   ¦   +---accounting
+    ¦   ¦   ¦       dashboard.html
+    ¦   ¦   ¦       
+    ¦   ¦   +---cashier
+    ¦   ¦   ¦       cashier_delete.html
+    ¦   ¦   ¦       cashier_form.html
+    ¦   ¦   ¦       cashier_list.html
+    ¦   ¦   ¦       cashier_profile.html
+    ¦   ¦   ¦       dashboard.html
+    ¦   ¦   ¦       
+    ¦   ¦   +---college
+    ¦   ¦   ¦       college_delete.html
+    ¦   ¦   ¦       college_form.html
+    ¦   ¦   ¦       college_list.html
+    ¦   ¦   ¦       college_profile.html
+    ¦   ¦   ¦       
+    ¦   ¦   +---faculty
+    ¦   ¦   ¦       faculty_delete.html
+    ¦   ¦   ¦       faculty_form.html
+    ¦   ¦   ¦       faculty_list.html
+    ¦   ¦   ¦       faculty_profile.html
+    ¦   ¦   ¦       
+    ¦   ¦   +---student
+    ¦   ¦   ¦       student_delete.html
+    ¦   ¦   ¦       student_form.html
+    ¦   ¦   ¦       student_list.html
+    ¦   ¦   ¦       student_profile.html
+    ¦   ¦   ¦       
+    ¦   ¦   +---subjects
+    ¦   ¦           student_delete.html
+    ¦   ¦           student_form.html
+    ¦   ¦           student_list.html
+    ¦   ¦           
+    ¦   +---tandikan_website
+    ¦       ¦   landing.html
+    ¦       ¦   
+    ¦       +---admin
+    ¦       ¦       dashboard.html
+    ¦       ¦       
+    ¦       +---cashier
+    ¦       ¦       dashboard.html
+    ¦       ¦       
+    ¦       +---college
+    ¦       ¦   ¦   dashboard.html
+    ¦       ¦   ¦   
+    ¦       ¦   +---forms
+    ¦       ¦           college_delete.html
+    ¦       ¦           college_form.html
+    ¦       ¦           college_list.html
+    ¦       ¦           college_profile.html
+    ¦       ¦           
+    ¦       +---faculty
+    ¦       ¦       dashboard.html
+    ¦       ¦       
+    ¦       +---login
+    ¦       ¦       login.html
+    ¦       ¦       
+    ¦       +---registrar
+    ¦       ¦       dashboard.html
+    ¦       ¦       
+    ¦       +---registration
+    ¦       ¦       register.html
+    ¦       ¦       
+    ¦       +---student
+    ¦       ¦   ¦   dashboard.html
+    ¦       ¦   ¦   login.html
+    ¦       ¦   ¦   
+    ¦       ¦   +---student
+    ¦       ¦           student_delete.html
+    ¦       ¦           student_form.html
+    ¦       ¦           student_list.html
+    ¦       ¦           student_profile.html
+    ¦       ¦           
+    ¦       +---template_backups
+    ¦               admin_base_dashboard_backup.html
+    ¦               cashier_base copy.html
+    ¦               
+    +---__pycache__
+            admin.cpython-313.pyc
+            apps.cpython-313.pyc
+            models.cpython-313.pyc
+            urls.cpython-313.pyc
+            views.cpython-313.pyc
+            __init__.cpython-313.pyc
+            
