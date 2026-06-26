@@ -1,0 +1,22 @@
+# Django Core
+Django>=5.2,<6.0
+djangorestframework>=3.15,<4.0
+django-cors-headers>=4.4,<5.0
+django-filter>=24.0,<25.0
+
+# Database
+dj-database-url>=2.2,<3.0
+psycopg2-binary>=2.9,<3.0
+
+# Environment
+python-dotenv>=1.0,<2.0
+
+# Authentication (Clerk JWT pre-wired)
+PyJWT>=2.8,<3.0
+cryptography>=43.0,<44.0
+
+# API Documentation
+drf-spectacular>=0.28,<1.0
+
+# Development
+django-extensions>=3.2,<4.0
