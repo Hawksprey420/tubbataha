@@ -1,0 +1,27 @@
+[    1431ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    1544ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    2203ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/students/?search=2024-00001:0
+[    2209ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/accounting/assessments/:0
+[    2231ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/students/?search=2024-00001:0
+[    2232ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/setup/academic-year-terms/?is_active=true:0
+[    2239ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/student-balance/2024-00001/:0
+[    8204ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    8242ms] [LOG] [Fast Refresh] done in 141ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[    8367ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/enrollment-period/active/:0
+[    8367ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/student-balance/2024-00001/:0
+[    8368ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/curriculum-status/2024-00001/:0
+[    8368ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/curriculum-status/2024-00001/:0
+[    8376ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/curriculum-status/2024-00001/:0
+[    8408ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/enrollment-period/active/:0
+[    8408ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/student-balance/2024-00001/:0
+[    8408ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/ai/curriculum-status/2024-00001/:0
+[   10736ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   10810ms] [LOG] [Fast Refresh] done in 175ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   19931ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   22437ms] [LOG] [Fast Refresh] done in 2612ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   22648ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/students/?search=2024-00001:0
+[   22649ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/grades/grade-sheets/:0
+[   22650ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/students/?search=2024-00001:0
+[   22650ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ http://localhost:9000/api/v1/grades/grade-sheets/:0
+[   22674ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477
+[   22809ms] [LOG] [Fast Refresh] done in 236ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477

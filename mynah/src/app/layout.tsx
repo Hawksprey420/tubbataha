@@ -1,29 +1,53 @@
-import type { Metadata } from 'next';
-import './globals.css';
-import { Sidebar } from '@/components/layout/sidebar';
+import { ClerkProvider } from "@clerk/nextjs";
+import type { ReactNode } from "react";
+
+import type { Metadata } from "next";
+
+import { ApiAuthBridge } from "@/components/tubbataha/api-auth-bridge";
+import { Toaster } from "@/components/ui/sonner";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { APP_CONFIG } from "@/config/app-config";
+import { fontVars } from "@/lib/fonts/registry";
+import { PREFERENCE_DEFAULTS } from "@/lib/preferences/preferences-config";
+import { ThemeBootScript } from "@/scripts/theme-boot";
+import { PreferencesStoreProvider } from "@/stores/preferences/preferences-provider";
+
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: 'Mynah — Project Tubbataha',
-  description:
-    'Agentic orchestration layer for Palawan State University Student Information System',
+  title: APP_CONFIG.meta.title,
+  description: APP_CONFIG.meta.description,
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+  const { theme_mode, theme_preset, content_layout, navbar_style, sidebar_variant, sidebar_collapsible, font } =
+    PREFERENCE_DEFAULTS;
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      data-theme-mode={theme_mode}
+      data-theme-preset={theme_preset}
+      data-content-layout={content_layout}
+      data-navbar-style={navbar_style}
+      data-sidebar-variant={sidebar_variant}
+      data-sidebar-collapsible={sidebar_collapsible}
+      data-font={font}
+      suppressHydrationWarning
+    >
       <head>
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
+        {/* Applies theme and layout preferences on load to avoid flicker and unnecessary server rerenders. */}
+        <ThemeBootScript />
       </head>
-      <body>
-        <Sidebar />
-        <main className="main-content">{children}</main>
+      <body className={`${fontVars} min-h-screen antialiased`}>
+        <ClerkProvider>
+          <ApiAuthBridge />
+          <TooltipProvider>
+            <PreferencesStoreProvider initialValues={PREFERENCE_DEFAULTS}>
+              {children}
+              <Toaster />
+            </PreferencesStoreProvider>
+          </TooltipProvider>
+        </ClerkProvider>
       </body>
     </html>
   );

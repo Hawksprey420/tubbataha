@@ -1,0 +1,69 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e14]:
+    - generic [ref=f3e15]:
+      - generic [ref=f3e17]:
+        - heading "Create your account" [level=1] [ref=f3e18]
+        - paragraph [ref=f3e19]: Welcome! Please fill in the details to get started.
+      - generic [ref=f3e20]:
+        - generic [ref=f3e22]:
+          - button "Sign in with Google Google" [ref=f3e23] [cursor=pointer]:
+            - generic [ref=f3e24]:
+              - generic "Sign in with Google" [ref=f3e26]
+              - generic [ref=f3e27]: Google
+          - button "Sign in with Microsoft Microsoft" [ref=f3e28] [cursor=pointer]:
+            - generic [ref=f3e29]:
+              - generic "Sign in with Microsoft" [ref=f3e31]
+              - generic [ref=f3e32]: Microsoft
+        - paragraph [ref=f3e35]: or
+        - generic [ref=f3e37]:
+          - generic [ref=f3e38]:
+            - generic [ref=f3e39]:
+              - generic [ref=f3e41]:
+                - generic [ref=f3e42]: First name
+                - textbox "First name" [ref=f3e44]: Juan
+              - generic [ref=f3e47]:
+                - generic [ref=f3e48]: Last name
+                - textbox "Last name" [ref=f3e50]: Dela Cruz
+            - generic [ref=f3e54]:
+              - generic [ref=f3e55]: Username
+              - textbox "Username" [ref=f3e57]:
+                - /placeholder: Enter your username
+                - text: juandelacruz2024
+            - generic [ref=f3e61]:
+              - generic [ref=f3e62]: Email address
+              - textbox "Email address" [active] [ref=f3e64]:
+                - /placeholder: Enter your email address
+                - text: tubbataha .test .student @gmail .com
+            - generic [ref=f3e68]:
+              - generic [ref=f3e69]: Phone number
+              - generic [ref=f3e71]:
+                - button "ph" [ref=f3e72] [cursor=pointer]
+                - generic [ref=f3e73]:
+                  - paragraph: "+63"
+                  - textbox "Phone number" [ref=f3e74]:
+                    - /placeholder: Enter your phone number
+            - generic [ref=f3e77]:
+              - generic [ref=f3e78]:
+                - generic [ref=f3e79]: Password
+                - generic [ref=f3e81]:
+                  - textbox "Password" [ref=f3e82]:
+                    - /placeholder: Create a password
+                    - text: TubbatahaTest !2026
+                  - button "Show password" [ref=f3e83] [cursor=pointer]
+              - generic [ref=f3e87]: Your password meets all the necessary requirements.
+              - paragraph [ref=f3e111]: Your password meets all the necessary requirements.
+          - button [ref=f3e90] [cursor=pointer]
+    - generic [ref=f3e94]:
+      - generic [ref=f3e95]:
+        - generic [ref=f3e96]: Already have an account?
+        - link "Sign in" [ref=f3e97] [cursor=pointer]:
+          - /url: http://localhost:3000/sign-in
+      - generic [ref=f3e99]:
+        - generic [ref=f3e101]:
+          - paragraph [ref=f3e102]: Secured by
+          - link "Clerk logo" [ref=f3e103] [cursor=pointer]:
+            - /url: https://go.clerk.com/components
+        - paragraph [ref=f3e109]: Development mode
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=f3e8] [cursor=pointer]
+  - alert [ref=f3e12]

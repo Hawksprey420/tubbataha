@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python manage.py test apps.enrollment.tests apps.admission.tests)",
+      "Bash(./.venv/Scripts/python.exe manage.py test apps.enrollment.tests apps.admission.tests)"
+    ]
+  }
+}

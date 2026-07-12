@@ -1,0 +1,82 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e5]:
+      - list [ref=f1e7]:
+        - listitem [ref=f1e8]:
+          - link "Mynah — Project Tubbataha" [ref=f1e9] [cursor=pointer]:
+            - /url: /dashboard/default
+      - generic [ref=f1e13]:
+        - list [ref=f1e16]:
+          - listitem [ref=f1e17]:
+            - button "Quick Create" [ref=f1e18]
+            - button "Inbox" [ref=f1e22]
+        - generic [ref=f1e24]:
+          - generic [ref=f1e25]: Overview
+          - list [ref=f1e27]:
+            - listitem [ref=f1e28]:
+              - link "Dashboard" [ref=f1e29] [cursor=pointer]:
+                - /url: /dashboard/default
+            - listitem [ref=f1e36]:
+              - link "Curriculum" [ref=f1e37] [cursor=pointer]:
+                - /url: /dashboard/academy
+            - listitem [ref=f1e42]:
+              - link "Calendar" [ref=f1e43] [cursor=pointer]:
+                - /url: /dashboard/calendar
+        - generic [ref=f1e47]:
+          - generic [ref=f1e48]: Student
+          - list [ref=f1e50]:
+            - listitem [ref=f1e51]:
+              - link "Enroll" [ref=f1e52] [cursor=pointer]:
+                - /url: /dashboard/enroll
+            - listitem [ref=f1e59]:
+              - link "Grades" [ref=f1e60] [cursor=pointer]:
+                - /url: /dashboard/grades
+            - listitem [ref=f1e64]:
+              - link "Payments" [ref=f1e65] [cursor=pointer]:
+                - /url: /dashboard/payments
+            - listitem [ref=f1e70]:
+              - link "Classroom" [ref=f1e71] [cursor=pointer]:
+                - /url: /dashboard/classroom
+            - listitem [ref=f1e78]:
+              - link "Mynah Chat" [ref=f1e79] [cursor=pointer]:
+                - /url: /dashboard/chat
+        - generic [ref=f1e83]:
+          - generic [ref=f1e84]: Administration
+          - list [ref=f1e86]:
+            - listitem [ref=f1e87]:
+              - link "Admin" [ref=f1e88] [cursor=pointer]:
+                - /url: /dashboard/admin
+            - listitem [ref=f1e92]:
+              - button "Authentication" [ref=f1e93]
+      - generic [ref=f1e106]:
+        - generic [ref=f1e108]:
+          - generic [ref=f1e109]: Need help?
+          - generic [ref=f1e110]: Contact the Registrar's Office for assistance.
+        - list [ref=f1e111]:
+          - listitem [ref=f1e112]:
+            - button "MS Maria Santos registrar@tubbataha.edu.ph" [ref=f1e113]:
+              - generic [ref=f1e114]: MS
+              - generic [ref=f1e116]:
+                - generic [ref=f1e117]: Maria Santos
+                - generic [ref=f1e118]: registrar@tubbataha.edu.ph
+    - main [ref=f1e123]:
+      - generic [ref=f1e125]:
+        - generic [ref=f1e126]:
+          - button "Toggle Sidebar" [ref=f1e127]
+          - button "Search ⌘ J" [ref=f1e129]:
+            - text: Search
+            - generic [ref=f1e130]:
+              - generic [ref=f1e131]: ⌘
+              - text: J
+          - generic [ref=f1e132]:
+            - heading "Command Palette" [level=2] [ref=f1e133]
+            - paragraph [ref=f1e134]: Search for a command to run...
+        - generic [ref=f1e135]:
+          - button [ref=f1e136]
+          - 'button "Current theme: light. Click to cycle themes" [ref=f1e137]'
+          - generic [ref=f1e138]: MS
+      - generic [ref=f1e141]:
+        - generic [ref=f1e142]: Current Term Assessment
+        - generic [ref=f1e152]: Pay Online
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=f1e166] [cursor=pointer]

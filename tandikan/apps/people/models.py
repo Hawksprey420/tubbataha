@@ -30,6 +30,16 @@ class Employee(models.Model):
         settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
         null=True, blank=True, related_name='employee_profile'
     )
+    assigned_college = models.ForeignKey(
+        'academic.College', on_delete=models.SET_NULL, null=True, blank=True,
+        related_name='college_admins',
+        help_text='Scope anchor for the college_admin PRISMS role'
+    )
+    assigned_campus = models.ForeignKey(
+        'institution.AcademicInstitution', on_delete=models.SET_NULL, null=True, blank=True,
+        related_name='campus_admins',
+        help_text='Scope anchor for the campus_admin PRISMS role'
+    )
 
     class Meta:
         ordering = ['last_name', 'first_name']
@@ -48,6 +58,10 @@ class Faculty(models.Model):
         related_name='faculty_members'
     )
     specialization = models.CharField(max_length=200, blank=True)
+    is_department_chair = models.BooleanField(
+        default=False,
+        help_text='Scope anchor for the department_chair PRISMS role — chairs their own `department` (College)'
+    )
 
     class Meta:
         verbose_name_plural = 'Faculty'
@@ -119,6 +133,10 @@ class Student(models.Model):
     user = models.OneToOneField(
         settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
         null=True, blank=True, related_name='student_profile'
+    )
+    clerk_user_id = models.CharField(
+        max_length=100, blank=True, db_index=True,
+        help_text='Clerk `sub` claim — used by Supabase RLS policies, independent of Django auth_user.id'
     )
 
     class Meta:

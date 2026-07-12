@@ -3,7 +3,8 @@ from rest_framework import serializers, viewsets
 from apps.core.permissions import IsAdminOrAccountingStaff, IsAdminOrRegistrar
 from .models import (
     AccountGroup, AccountClassification, AccountCategory, ChartOfAccount,
-    FeeTemplate, FeeTemplateEntry, Assessment, AssessmentLineItem,
+    FeeTemplate, FeeTemplateEntry, SubjectSpecialFee, Assessment, AssessmentLineItem,
+    PromissoryNote, DebitCreditMemo,
     StudentLedger, StudentClearance, ExaminationPermit, ScholarGrant,
 )
 
@@ -55,6 +56,24 @@ class ScholarGrantSerializer(serializers.ModelSerializer):
         model = ScholarGrant
         fields = '__all__'
 
+class SubjectSpecialFeeSerializer(serializers.ModelSerializer):
+    subject_code = serializers.CharField(source='subject.subject_code', read_only=True)
+    account_name = serializers.CharField(source='account.account_name', read_only=True)
+    class Meta:
+        model = SubjectSpecialFee
+        fields = '__all__'
+
+class PromissoryNoteSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = PromissoryNote
+        fields = '__all__'
+
+class DebitCreditMemoSerializer(serializers.ModelSerializer):
+    account_name = serializers.CharField(source='account.account_name', read_only=True)
+    class Meta:
+        model = DebitCreditMemo
+        fields = '__all__'
+
 class ChartOfAccountViewSet(viewsets.ModelViewSet):
     queryset = ChartOfAccount.objects.all()
     serializer_class = ChartOfAccountSerializer
@@ -99,3 +118,21 @@ class ExaminationPermitViewSet(viewsets.ReadOnlyModelViewSet):
         if student_id:
             return ExaminationPermit.objects.filter(student__student_id=student_id)
         return ExaminationPermit.objects.all()
+
+class SubjectSpecialFeeViewSet(viewsets.ModelViewSet):
+    queryset = SubjectSpecialFee.objects.select_related('subject', 'account').all()
+    serializer_class = SubjectSpecialFeeSerializer
+    permission_classes = [IsAdminOrAccountingStaff]
+    filterset_fields = ['subject', 'academic_year_term']
+
+class PromissoryNoteViewSet(viewsets.ModelViewSet):
+    queryset = PromissoryNote.objects.select_related('student').all()
+    serializer_class = PromissoryNoteSerializer
+    permission_classes = [IsAdminOrAccountingStaff]
+    filterset_fields = ['student', 'academic_year_term', 'is_fulfilled']
+
+class DebitCreditMemoViewSet(viewsets.ModelViewSet):
+    queryset = DebitCreditMemo.objects.select_related('student', 'account').all()
+    serializer_class = DebitCreditMemoSerializer
+    permission_classes = [IsAdminOrAccountingStaff]
+    filterset_fields = ['student', 'memo_type']

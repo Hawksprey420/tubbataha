@@ -21,10 +21,13 @@ build/
 .nuxt/
 .svelte-kit/
 
-# Environment files
+# Environment files — single source at repo root; nested per-app .env files
+# are gitignored too so a stray one can never accidentally get committed.
 .env
 .env.*
-!.env.example
+**/.env
+**/.env.*
+!/.env.example
 
 # Logs
 npm-debug.log*
@@ -38,3 +41,14 @@ pnpm-debug.log*
 # OS
 .DS_Store
 Thumbs.db
+
+# Claude-specific
+.remember/
+theme-after-click-1.png
+v5-academy.png
+v5-enroll.png
+v5-payments.png
+v6-chat-e2e.png
+v8-branding-fixed.png
+.env.example
+debug.log

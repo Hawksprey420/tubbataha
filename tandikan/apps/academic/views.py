@@ -46,3 +46,9 @@ class MajorDisciplineViewSet(viewsets.ModelViewSet):
     serializer_class = MajorDisciplineSerializer
     permission_classes = [IsAdminOrRegistrar]
     search_fields = ['major_code', 'major_discipline']
+
+class MajorDisciplineGroupViewSet(viewsets.ModelViewSet):
+    queryset = MajorDisciplineGroup.objects.all()
+    serializer_class = MajorDisciplineGroupSerializer
+    permission_classes = [IsAdminOrRegistrar]
+    search_fields = ['group_code', 'group_description']

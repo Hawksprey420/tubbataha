@@ -1,0 +1,93 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Mynah — Project Tubbataha" [ref=e9] [cursor=pointer]:
+            - /url: /dashboard/default
+      - generic [ref=e13]:
+        - list [ref=e16]:
+          - listitem [ref=e17]:
+            - button "Quick Create" [ref=e18]
+            - button "Inbox" [ref=e22]
+        - generic [ref=e24]:
+          - generic [ref=e25]: Overview
+          - list [ref=e27]:
+            - listitem [ref=e28]:
+              - link "Dashboard" [ref=e29] [cursor=pointer]:
+                - /url: /dashboard/default
+            - listitem [ref=e36]:
+              - link "Curriculum" [ref=e37] [cursor=pointer]:
+                - /url: /dashboard/academy
+            - listitem [ref=e42]:
+              - link "Calendar" [ref=e43] [cursor=pointer]:
+                - /url: /dashboard/calendar
+        - generic [ref=e47]:
+          - generic [ref=e48]: Student
+          - list [ref=e50]:
+            - listitem [ref=e51]:
+              - link "Enroll" [ref=e52] [cursor=pointer]:
+                - /url: /dashboard/enroll
+            - listitem [ref=e59]:
+              - link "Grades" [ref=e60] [cursor=pointer]:
+                - /url: /dashboard/grades
+            - listitem [ref=e64]:
+              - link "Payments" [ref=e65] [cursor=pointer]:
+                - /url: /dashboard/payments
+            - listitem [ref=e70]:
+              - link "Classroom" [ref=e71] [cursor=pointer]:
+                - /url: /dashboard/classroom
+            - listitem [ref=e78]:
+              - link "Mynah Chat" [ref=e79] [cursor=pointer]:
+                - /url: /dashboard/chat
+        - generic [ref=e83]:
+          - generic [ref=e84]: Administration
+          - list [ref=e86]:
+            - listitem [ref=e87]:
+              - link "Admin" [ref=e88] [cursor=pointer]:
+                - /url: /dashboard/admin
+            - listitem [ref=e92]:
+              - button "Authentication" [ref=e93]
+      - generic [ref=e106]:
+        - generic [ref=e108]:
+          - generic [ref=e109]: Looking for something more?
+          - generic [ref=e110]:
+            - text: Open an issue or do reach out to me on
+            - link "Reach out on X" [ref=e111] [cursor=pointer]:
+              - /url: https://x.com/arhamkhnz
+            - text: .
+        - list [ref=e114]:
+          - listitem [ref=e115]:
+            - button "AK Arham Khan hello@arhamkhnz.com" [ref=e116]:
+              - generic [ref=e117]: AK
+              - generic [ref=e119]:
+                - generic [ref=e120]: Arham Khan
+                - generic [ref=e121]: hello@arhamkhnz.com
+    - main [ref=e126]:
+      - generic [ref=e128]:
+        - generic [ref=e129]:
+          - button "Toggle Sidebar" [ref=e130]
+          - button "Search ⌘ J" [ref=e132]:
+            - text: Search
+            - generic [ref=e133]:
+              - generic [ref=e134]: ⌘
+              - text: J
+          - generic [ref=e135]:
+            - heading "Command Palette" [level=2] [ref=e136]
+            - paragraph [ref=e137]: Search for a command to run...
+        - generic [ref=e138]:
+          - button [ref=e139]
+          - 'button "Current theme: light. Click to cycle themes" [ref=e140]'
+          - link "Open GitHub repository" [ref=e141] [cursor=pointer]:
+            - /url: https://github.com/arhamkhnz/next-shadcn-admin-dashboard
+            - img "GitHub"
+          - generic [ref=e142]: AK
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e147]: Enrollment Period
+          - generic [ref=e158]: Outstanding Balance
+          - generic [ref=e168]: Curriculum Progress
+        - generic [ref=e180]:
+          - generic [ref=e181]: Remaining Subjects
+          - generic [ref=e185]: Subjects left to complete your curriculum
+  - region "Notifications alt+T"

@@ -1,0 +1,111 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e5]:
+      - list [ref=f1e7]:
+        - listitem [ref=f1e8]:
+          - link "Mynah — Project Tubbataha" [ref=f1e9] [cursor=pointer]:
+            - /url: /dashboard/default
+      - generic [ref=f1e13]:
+        - list [ref=f1e16]:
+          - listitem [ref=f1e17]:
+            - button "Quick Create" [ref=f1e18]
+            - button "Inbox" [ref=f1e22]
+        - generic [ref=f1e24]:
+          - generic [ref=f1e25]: Overview
+          - list [ref=f1e27]:
+            - listitem [ref=f1e28]:
+              - link "Dashboard" [ref=f1e29] [cursor=pointer]:
+                - /url: /dashboard/default
+            - listitem [ref=f1e36]:
+              - link "Curriculum" [ref=f1e37] [cursor=pointer]:
+                - /url: /dashboard/academy
+            - listitem [ref=f1e42]:
+              - link "Calendar" [ref=f1e43] [cursor=pointer]:
+                - /url: /dashboard/calendar
+        - generic [ref=f1e47]:
+          - generic [ref=f1e48]: Student
+          - list [ref=f1e50]:
+            - listitem [ref=f1e51]:
+              - link "Enroll" [ref=f1e52] [cursor=pointer]:
+                - /url: /dashboard/enroll
+            - listitem [ref=f1e59]:
+              - link "Grades" [ref=f1e60] [cursor=pointer]:
+                - /url: /dashboard/grades
+            - listitem [ref=f1e64]:
+              - link "Payments" [ref=f1e65] [cursor=pointer]:
+                - /url: /dashboard/payments
+            - listitem [ref=f1e70]:
+              - link "Classroom" [ref=f1e71] [cursor=pointer]:
+                - /url: /dashboard/classroom
+            - listitem [ref=f1e78]:
+              - link "Mynah Chat" [ref=f1e79] [cursor=pointer]:
+                - /url: /dashboard/chat
+        - generic [ref=f1e83]:
+          - generic [ref=f1e84]: Administration
+          - list [ref=f1e86]:
+            - listitem [ref=f1e87]:
+              - link "Admin" [ref=f1e88] [cursor=pointer]:
+                - /url: /dashboard/admin
+            - listitem [ref=f1e92]:
+              - button "Authentication" [ref=f1e93]
+      - generic [ref=f1e106]:
+        - generic [ref=f1e108]:
+          - generic [ref=f1e109]: Looking for something more?
+          - generic [ref=f1e110]:
+            - text: Open an issue or do reach out to me on
+            - link "Reach out on X" [ref=f1e111] [cursor=pointer]:
+              - /url: https://x.com/arhamkhnz
+            - text: .
+        - list [ref=f1e114]:
+          - listitem [ref=f1e115]:
+            - button "Arham Khan Arham Khan hello@arhamkhnz.com" [ref=f1e200]:
+              - img "Arham Khan" [ref=f1e201]
+              - generic [ref=f1e119]:
+                - generic [ref=f1e120]: Arham Khan
+                - generic [ref=f1e121]: hello@arhamkhnz.com
+    - main [ref=f1e126]:
+      - generic [ref=f1e128]:
+        - generic [ref=f1e129]:
+          - button "Toggle Sidebar" [ref=f1e130]
+          - button "Search ⌘ J" [ref=f1e132]:
+            - text: Search
+            - generic [ref=f1e133]:
+              - generic [ref=f1e134]: ⌘
+              - text: J
+          - generic [ref=f1e135]:
+            - heading "Command Palette" [level=2] [ref=f1e136]
+            - paragraph [ref=f1e137]: Search for a command to run...
+        - generic [ref=f1e138]:
+          - button [ref=f1e139]
+          - 'button "Current theme: dark. Click to cycle themes" [active] [ref=f1e224]'
+          - link "Open GitHub repository" [ref=f1e141] [cursor=pointer]:
+            - /url: https://github.com/arhamkhnz/next-shadcn-admin-dashboard
+            - img "GitHub"
+          - img "Arham Khan" [ref=f1e202]
+      - generic [ref=f1e145]:
+        - generic [ref=f1e146]:
+          - generic [ref=f1e147]:
+            - generic [ref=f1e148]: Enrollment Period
+            - alert [ref=f1e203]:
+              - generic [ref=f1e206]: Something went wrong
+              - generic [ref=f1e207]: Authentication credentials were not provided.
+          - generic [ref=f1e158]:
+            - generic [ref=f1e159]: Outstanding Balance
+            - alert [ref=f1e208]:
+              - generic [ref=f1e211]: Something went wrong
+              - generic [ref=f1e212]: Authentication credentials were not provided.
+          - generic [ref=f1e168]:
+            - generic [ref=f1e169]: Curriculum Progress
+            - alert [ref=f1e213]:
+              - generic [ref=f1e216]: Something went wrong
+              - generic [ref=f1e217]: Authentication credentials were not provided.
+        - generic [ref=f1e179]:
+          - generic [ref=f1e180]:
+            - generic [ref=f1e181]: Remaining Subjects
+            - generic [ref=f1e185]: Subjects left to complete your curriculum
+          - alert [ref=f1e218]:
+            - generic [ref=f1e221]: Something went wrong
+            - generic [ref=f1e222]: Authentication credentials were not provided.
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=f1e196] [cursor=pointer]
+  - alert [ref=f1e223]

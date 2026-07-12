@@ -6,8 +6,14 @@ Shared settings for all environments.
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
+
+# Single source of truth for env vars lives at the repo root (sibling to
+# tandikan/ and mynah/), not inside tandikan/ itself.
+load_dotenv(BASE_DIR.parent / '.env')
 
 # =============================================================================
 # INSTALLED APPS
@@ -177,6 +183,9 @@ CLERK_JWKS_URL = os.environ.get(
     'CLERK_JWKS_URL',
     'https://placeholder.clerk.accounts.dev/.well-known/jwks.json'
 )
+# The Clerk Frontend API host that issues tokens — validated against the JWT's
+# `iss` claim. Same value as CLERK_JWKS_URL minus the well-known path.
+CLERK_ISSUER = os.environ.get('CLERK_ISSUER', 'https://placeholder.clerk.accounts.dev')
 
 # =============================================================================
 # SUPABASE (Pre-wired — swap placeholder values in .env)

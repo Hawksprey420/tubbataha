@@ -1,0 +1,94 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic [ref=f3e5]:
+      - list [ref=f3e7]:
+        - listitem [ref=f3e8]:
+          - link "Mynah — Project Tubbataha" [ref=f3e9] [cursor=pointer]:
+            - /url: /dashboard/default
+      - generic [ref=f3e13]:
+        - list [ref=f3e16]:
+          - listitem [ref=f3e17]:
+            - button "Quick Create" [ref=f3e18]
+            - button "Inbox" [ref=f3e22]
+        - generic [ref=f3e24]:
+          - generic [ref=f3e25]: Overview
+          - list [ref=f3e27]:
+            - listitem [ref=f3e28]:
+              - link "Dashboard" [ref=f3e29] [cursor=pointer]:
+                - /url: /dashboard/default
+            - listitem [ref=f3e36]:
+              - link "Curriculum" [ref=f3e37] [cursor=pointer]:
+                - /url: /dashboard/academy
+            - listitem [ref=f3e42]:
+              - link "Calendar" [ref=f3e43] [cursor=pointer]:
+                - /url: /dashboard/calendar
+        - generic [ref=f3e47]:
+          - generic [ref=f3e48]: Student
+          - list [ref=f3e50]:
+            - listitem [ref=f3e51]:
+              - link "Enroll" [ref=f3e52] [cursor=pointer]:
+                - /url: /dashboard/enroll
+            - listitem [ref=f3e59]:
+              - link "Grades" [ref=f3e60] [cursor=pointer]:
+                - /url: /dashboard/grades
+            - listitem [ref=f3e64]:
+              - link "Payments" [ref=f3e65] [cursor=pointer]:
+                - /url: /dashboard/payments
+            - listitem [ref=f3e70]:
+              - link "Classroom" [ref=f3e71] [cursor=pointer]:
+                - /url: /dashboard/classroom
+            - listitem [ref=f3e78]:
+              - link "Mynah Chat" [ref=f3e79] [cursor=pointer]:
+                - /url: /dashboard/chat
+        - generic [ref=f3e83]:
+          - generic [ref=f3e84]: Administration
+          - list [ref=f3e86]:
+            - listitem [ref=f3e87]:
+              - link "Admin" [ref=f3e88] [cursor=pointer]:
+                - /url: /dashboard/admin
+            - listitem [ref=f3e92]:
+              - button "Authentication" [ref=f3e93]
+      - generic [ref=f3e106]:
+        - generic [ref=f3e108]:
+          - generic [ref=f3e109]: Looking for something more?
+          - generic [ref=f3e110]:
+            - text: Open an issue or do reach out to me on
+            - link "Reach out on X" [ref=f3e111] [cursor=pointer]:
+              - /url: https://x.com/arhamkhnz
+            - text: .
+        - list [ref=f3e114]:
+          - listitem [ref=f3e115]:
+            - button "AK Arham Khan hello@arhamkhnz.com" [ref=f3e116]:
+              - generic [ref=f3e117]: AK
+              - generic [ref=f3e119]:
+                - generic [ref=f3e120]: Arham Khan
+                - generic [ref=f3e121]: hello@arhamkhnz.com
+    - main [ref=f3e126]:
+      - generic [ref=f3e128]:
+        - generic [ref=f3e129]:
+          - button "Toggle Sidebar" [ref=f3e130]
+          - button "Search ⌘ J" [ref=f3e132]:
+            - text: Search
+            - generic [ref=f3e133]:
+              - generic [ref=f3e134]: ⌘
+              - text: J
+          - generic [ref=f3e135]:
+            - heading "Command Palette" [level=2] [ref=f3e136]
+            - paragraph [ref=f3e137]: Search for a command to run...
+        - generic [ref=f3e138]:
+          - button [ref=f3e139]
+          - 'button "Current theme: light. Click to cycle themes" [ref=f3e140]'
+          - link "Open GitHub repository" [ref=f3e141] [cursor=pointer]:
+            - /url: https://github.com/arhamkhnz/next-shadcn-admin-dashboard
+            - img "GitHub"
+          - generic [ref=f3e142]: AK
+      - generic [ref=f3e145]:
+        - generic [ref=f3e146]:
+          - generic [ref=f3e147]: Enrollment Period
+          - generic [ref=f3e158]: Outstanding Balance
+          - generic [ref=f3e168]: Curriculum Progress
+        - generic [ref=f3e180]:
+          - generic [ref=f3e181]: Remaining Subjects
+          - generic [ref=f3e185]: Subjects left to complete your curriculum
+  - region "Notifications alt+T"
+  - button "Open Next.js Dev Tools" [ref=f3e196] [cursor=pointer]

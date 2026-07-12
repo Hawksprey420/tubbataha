@@ -1,12 +1,16 @@
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
 from .views import (ChartOfAccountViewSet, FeeTemplateViewSet, AssessmentViewSet,
-                    StudentLedgerViewSet, StudentClearanceViewSet, ExaminationPermitViewSet)
+                    StudentLedgerViewSet, StudentClearanceViewSet, ExaminationPermitViewSet,
+                    SubjectSpecialFeeViewSet, PromissoryNoteViewSet, DebitCreditMemoViewSet)
 
 router = DefaultRouter()
 router.register(r'chart-of-accounts', ChartOfAccountViewSet)
 router.register(r'fee-templates', FeeTemplateViewSet)
 router.register(r'assessments', AssessmentViewSet)
+router.register(r'special-fees', SubjectSpecialFeeViewSet)
+router.register(r'promissory-notes', PromissoryNoteViewSet)
+router.register(r'memos', DebitCreditMemoViewSet)
 
 urlpatterns = [
     path('', include(router.urls)),

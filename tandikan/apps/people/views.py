@@ -1,5 +1,7 @@
 """Views for People."""
-from rest_framework import serializers, viewsets
+from rest_framework import serializers, viewsets, status
+from rest_framework.decorators import action
+from rest_framework.response import Response
 from apps.core.permissions import IsAdminOrRegistrar, IsOwnerOrStaff
 from .models import Employee, Faculty, Student, StudentProfile
 
@@ -45,6 +47,66 @@ class StudentViewSet(viewsets.ModelViewSet):
     permission_classes = [IsAdminOrRegistrar]
     filterset_fields = ['academic_program', 'year_level', 'status', 'student_type']
     search_fields = ['student_id', 'first_name', 'last_name']
+
+    @action(detail=True, methods=['get'], url_path='current-load')
+    def current_load(self, request, pk=None):
+        """
+        GET /api/v1/students/{id}/current-load/
+        Enrolled sections, units, and schedule for the active term (plan.md Tool A).
+        """
+        from apps.institution.models import AcademicYearTerm
+        from apps.enrollment.models import EnrollmentRecord, StudentLoad
+
+        student = self.get_object()
+        active_term = AcademicYearTerm.objects.filter(is_active=True).first()
+        if not active_term:
+            return Response(
+                {'error': 'No active academic term configured.'},
+                status=status.HTTP_404_NOT_FOUND,
+            )
+
+        enrollment = EnrollmentRecord.objects.filter(
+            student=student, academic_year_term=active_term
+        ).first()
+        if not enrollment:
+            return Response({
+                'student_id': student.student_id,
+                'term': str(active_term),
+                'is_enrolled': False,
+                'sections': [],
+                'total_units': 0,
+            })
+
+        loads = StudentLoad.objects.filter(
+            enrollment=enrollment, status='ACTIVE'
+        ).select_related('section__subject', 'section__faculty__employee', 'section__room')
+
+        sections = []
+        total_units = 0
+        for load in loads:
+            section = load.section
+            subject = section.subject
+            total_units += float(subject.academic_units)
+            sections.append({
+                'section_code': section.section_code,
+                'subject_code': subject.subject_code,
+                'subject_title': subject.subject_title,
+                'units': float(subject.academic_units),
+                'schedule_day': section.schedule_day,
+                'schedule_time_start': str(section.schedule_time_start) if section.schedule_time_start else None,
+                'schedule_time_end': str(section.schedule_time_end) if section.schedule_time_end else None,
+                'room': str(section.room) if section.room else None,
+                'faculty': str(section.faculty.employee) if section.faculty else None,
+            })
+
+        return Response({
+            'student_id': student.student_id,
+            'term': str(active_term),
+            'is_enrolled': True,
+            'enrollment_status': enrollment.status,
+            'sections': sections,
+            'total_units': total_units,
+        })
 
 class StudentProfileViewSet(viewsets.ModelViewSet):
     queryset = StudentProfile.objects.all()

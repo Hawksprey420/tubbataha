@@ -14,6 +14,16 @@ class OfficialReceiptSerializer(serializers.ModelSerializer):
         model = OfficialReceipt
         fields = '__all__'
 
+class CashierSessionSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = CashierSession
+        fields = '__all__'
+
+class CashCountSheetSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = CashCountSheet
+        fields = '__all__'
+
 class PaymentViewSet(viewsets.ModelViewSet):
     queryset = Payment.objects.select_related('student', 'received_by').all()
     serializer_class = PaymentSerializer
@@ -24,3 +34,15 @@ class OfficialReceiptViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = OfficialReceipt.objects.select_related('payment').all()
     serializer_class = OfficialReceiptSerializer
     permission_classes = [IsAdminOrCashier]
+
+class CashierSessionViewSet(viewsets.ModelViewSet):
+    queryset = CashierSession.objects.select_related('cashier').all()
+    serializer_class = CashierSessionSerializer
+    permission_classes = [IsAdminOrCashier]
+    filterset_fields = ['cashier']
+
+class CashCountSheetViewSet(viewsets.ModelViewSet):
+    queryset = CashCountSheet.objects.select_related('session').all()
+    serializer_class = CashCountSheetSerializer
+    permission_classes = [IsAdminOrCashier]
+    filterset_fields = ['session']

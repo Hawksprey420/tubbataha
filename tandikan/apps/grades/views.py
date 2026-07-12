@@ -5,6 +5,11 @@ from rest_framework.response import Response
 from apps.core.permissions import IsAdminOrRegistrar, IsAdminOrFaculty
 from .models import GradeFormat, GradePoint, GradeSheet, GradeEntry, GradeCorrection
 
+class GradeFormatSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = GradeFormat
+        fields = '__all__'
+
 class GradePointSerializer(serializers.ModelSerializer):
     class Meta:
         model = GradePoint
@@ -29,6 +34,17 @@ class GradeSheetSerializer(serializers.ModelSerializer):
     class Meta:
         model = GradeSheet
         fields = '__all__'
+
+class GradeFormatViewSet(viewsets.ModelViewSet):
+    queryset = GradeFormat.objects.all()
+    serializer_class = GradeFormatSerializer
+    permission_classes = [IsAdminOrRegistrar]
+
+class GradePointViewSet(viewsets.ModelViewSet):
+    queryset = GradePoint.objects.select_related('grade_format').all()
+    serializer_class = GradePointSerializer
+    permission_classes = [IsAdminOrRegistrar]
+    filterset_fields = ['grade_format']
 
 class GradeSheetViewSet(viewsets.ModelViewSet):
     queryset = GradeSheet.objects.prefetch_related('entries__student', 'entries__grade_point').all()
