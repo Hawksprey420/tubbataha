@@ -1,54 +1,89 @@
+# =============================================================================
 # Python
+# =============================================================================
+
+# Virtual environments
 .venv/
 venv/
 env/
-Lib/
-Include/
-Scripts/
+
+# Python cache
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# =============================================================================
 # Node.js
+# =============================================================================
+
 node_modules/
 .npm/
 .pnpm-store/
 .yarn/
 
+# =============================================================================
 # Build outputs
+# =============================================================================
+
+.next/
 dist/
 build/
-.next/
 .nuxt/
 .svelte-kit/
+coverage/
 
-# Environment files — single source at repo root; nested per-app .env files
-# are gitignored too so a stray one can never accidentally get committed.
+# =============================================================================
+# Environment files
+# =============================================================================
+
+# Real secrets
 .env
 .env.*
 **/.env
 **/.env.*
-!/.env.example
 
+# Keep examples
+!/.env.example
+!**/.env.example
+
+# =============================================================================
 # Logs
+# =============================================================================
+
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+*.log
 
-# IDE
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+
 .vscode/
 .idea/
 
-# OS
+# =============================================================================
+# Operating System
+# =============================================================================
+
 .DS_Store
 Thumbs.db
 
-# Claude-specific
+# =============================================================================
+# Project-specific temporary files
+# =============================================================================
+
 .remember/
+
 theme-after-click-1.png
 v5-academy.png
 v5-enroll.png
 v5-payments.png
 v6-chat-e2e.png
 v8-branding-fixed.png
-.env.example
+
 debug.log
